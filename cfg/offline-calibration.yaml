@@ -1,0 +1,13 @@
+# General
+calibration_trajectories_dir: "data/calibration_trajectories"
+questions_list_path: "data/aeqa-questions-calibration.json" 
+question_step_info_path: "data/annotated_frontier_data.json"
+
+# VLM settings (Check models/Qwen for inference server files)
+vlm_host_name: "localhost" # Inference server hostname/IP
+vlm_port: 8000 # Inference server port
+
+# eCDF save settings
+output_dir: "models/Holm-Bonferroni"
+output_name: "Holm-Bonferroni-Offline"
+noise: 0.0

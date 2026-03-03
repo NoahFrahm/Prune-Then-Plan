@@ -1,0 +1,8351 @@
+[
+  {
+    "question": "Did I finish the snack I left in the living room?",
+    "answer": "No, the snack is still there.",
+    "category": "state",
+    "question_id": "708cc302-c547-5688-a504-60bc2b4cce25",
+    "episode_history": "00839-zt1RVoi7PcG",
+    "position": [
+      0.6112639307975769,
+      0.11293673515319824,
+      3.6077260971069336
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.7867040634155273,
+        0.11293673515319824,
+        -1.325286626815796
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the front door in the entryway unlocked when I came home?",
+    "answer": "No, the front door is locked.",
+    "category": "state",
+    "question_id": "e8129e6e-3806-5c4f-9d40-698c3b1674db",
+    "episode_history": "00547-9h5JJxM6E5S",
+    "position": [
+      2.640321969985962,
+      0.1610340178012848,
+      -0.39640018343925476
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        7.316718101501465,
+        0.1610340178012848,
+        5.677156925201416
+      ],
+      "rotation": [
+        0.2588193118572235,
+        0.0,
+        -0.9659257531166077,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the door to the bathroom closed?",
+    "answer": "No, the door is open.",
+    "category": "state",
+    "question_id": "23adb53a-7e40-5e80-9d8c-713f2b14c9f2",
+    "episode_history": "00386-b3WpMbPFB6q",
+    "position": [
+      -4.116783618927002,
+      0.16482782363891602,
+      -3.4275834560394287
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -9.778678894042969,
+        0.16482782363891602,
+        2.244133234024048
+      ],
+      "rotation": [
+        1.1920928955078125e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the TV on in the living room?",
+    "answer": "No, the TV is off.",
+    "category": "state",
+    "question_id": "9c0ae116-e947-53b2-90ad-f31f2812556c",
+    "episode_history": "00869-MHPLjHsuG27",
+    "position": [
+      -2.5835628509521484,
+      -1.4139410257339478,
+      6.592453956604004
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.900550127029419,
+        -1.4139410257339478,
+        5.56089448928833
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the lamp in the living room on?",
+    "answer": "Yes, it is turned on.",
+    "category": "state",
+    "question_id": "6bbf0c30-4f8c-51ca-9889-94d499ae73c7",
+    "episode_history": "00401-H8rQCnvBgo6",
+    "position": [
+      2.0184454917907715,
+      0.1905980259180069,
+      -2.5771307945251465
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.937148094177246,
+        0.1905980259180069,
+        -3.302060127258301
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.25881898403167725,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I close the curtain in the bedroom?",
+    "answer": "Yes, the curtain is closed.",
+    "category": "state",
+    "question_id": "0cf3c5b2-a303-5382-9e11-61c0a6cebde6",
+    "episode_history": "00173-qZ4B7U6XE5Y",
+    "position": [
+      -5.958442687988281,
+      0.1653902530670166,
+      -0.09513319283723831
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.3755255937576294,
+        0.1653902530670166,
+        5.7526044845581055
+      ],
+      "rotation": [
+        2.384185791015625e-07,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the shelf above the sign in the dining room still cluttered with decorations?",
+    "answer": "Yes, there are still decorations on the shelf.",
+    "category": "state",
+    "question_id": "3117029f-837b-5d50-ab42-accb26406277",
+    "episode_history": "00410-v7DzfFFEpsD",
+    "position": [
+      13.592059135437012,
+      -2.294631242752075,
+      -0.19137988984584808
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        14.23607063293457,
+        -2.294631242752075,
+        0.4468938708305359
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I remember to turn off the lights above the mirror in the bathroom?",
+    "answer": "No, the lights are on.",
+    "category": "state",
+    "question_id": "eca764f8-b4b5-5de1-b16f-939d442cfbf8",
+    "episode_history": "00732-Z2DQddYp1fn",
+    "position": [
+      -0.5399582982063293,
+      0.15226435661315918,
+      -8.278474807739258
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.2899582386016846,
+        0.15226435661315918,
+        -8.278474807739258
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the ceiling light in the living room turned on?",
+    "answer": "Yes, the ceiling light is on.",
+    "category": "state",
+    "question_id": "7adf689b-f2c3-58f0-b876-e1e4a70134b3",
+    "episode_history": "00043-Jfyvj3xn2aJ",
+    "position": [
+      -3.5901994705200195,
+      0.05875343084335327,
+      -1.4417247772216797
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.308399200439453,
+        0.05875343084335327,
+        -3.416092872619629
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Have I hung up the utensils in the kitchen yet?",
+    "answer": "Yes, they're hung up and put away.",
+    "category": "state",
+    "question_id": "5afc2828-6f73-5c30-be31-332e0434545c",
+    "episode_history": "00055-HxmXPBbFCkH",
+    "position": [
+      -6.8810882568359375,
+      -2.7635574340820312,
+      0.886831521987915
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -8.829645156860352,
+        -2.7635574340820312,
+        2.011831521987915
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the blinds closed in the kitchen?",
+    "answer": "No.",
+    "category": "state",
+    "question_id": "8f38b621-a4b9-566c-83e3-f7175b9cb524",
+    "episode_history": "00706-YHmAkqgwe2p",
+    "position": [
+      -5.041609287261963,
+      0.07948863506317139,
+      -0.41836869716644287
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -11.981188774108887,
+        0.07948863506317139,
+        1.4231376647949219
+      ],
+      "rotation": [
+        0.7071067690849304,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the television on in the living room?",
+    "answer": "No, the television is off.",
+    "category": "state",
+    "question_id": "1c7f5c0a-7c80-5b96-8f4b-48bf2eceb2f9",
+    "episode_history": "00313-PE6kVEtrxtj",
+    "position": [
+      1.3768597841262817,
+      0.09852778911590576,
+      0.18483103811740875
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.2273406833410263,
+        0.09852778911590576,
+        3.175856113433838
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I close the door near the stairway before I left?",
+    "answer": "No, the door is not closed.",
+    "category": "state",
+    "question_id": "ade8a65c-3284-50a7-81ad-f8f453a9b5bc",
+    "episode_history": "00262-1xGrZPxG1Hz",
+    "position": [
+      -0.10056068003177643,
+      0.11077675223350525,
+      3.621690273284912
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.662783145904541,
+        0.11077675223350525,
+        3.110865831375122
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the window open in the study?",
+    "answer": "No, the window is closed.",
+    "category": "state",
+    "question_id": "29d1010d-e2c4-5ed2-8b58-03c6cef2d1de",
+    "episode_history": "00880-Nfvxx8J5NCo",
+    "position": [
+      -1.4946134090423584,
+      0.1808570772409439,
+      -0.9834294319152832
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.6010351181030273,
+        0.1808570772409439,
+        -2.0124776363372803
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I turn off the lamp near the fireplace in the living room?",
+    "answer": "Yes, the lamp is turned off.",
+    "category": "state",
+    "question_id": "7bd1a493-ffd2-5a5c-b021-91b4ac92922c",
+    "episode_history": "00685-ENiCjXWB6aQ",
+    "position": [
+      1.2914514541625977,
+      0.17763862013816833,
+      0.8024322390556335
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.23703616857528687,
+        0.18881310522556305,
+        12.559723854064941
+      ],
+      "rotation": [
+        0.258819043636322,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the entrance door of the house in the entryway closed?",
+    "answer": "Yes, the entrance door is closed.",
+    "category": "state",
+    "question_id": "7999db53-a8bb-5060-a02d-8f27eb1940d4",
+    "episode_history": "00624-ooq3SnvC79d",
+    "position": [
+      1.4086408615112305,
+      0.11453929543495178,
+      5.960709571838379
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.03838209807872772,
+        0.11453929543495178,
+        0.6461266279220581
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the blinds in the living room fully closed?",
+    "answer": "No, the blinds are partially open.",
+    "category": "state",
+    "question_id": "c9cbf061-7922-5a0e-b193-15337bfff8d3",
+    "episode_history": "00538-3CBBjsNkhqW",
+    "position": [
+      -10.495138168334961,
+      0.09261441230773926,
+      4.000819683074951
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -16.376705169677734,
+        0.09261441230773926,
+        3.625819683074951
+      ],
+      "rotation": [
+        0.7071069478988647,
+        0.0,
+        0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I close the curtains in the living room before leaving?",
+    "answer": "No, the curtains are not closed.",
+    "category": "state",
+    "question_id": "e97bbb15-7f1a-5c40-a106-fe8217474a40",
+    "episode_history": "00043-Jfyvj3xn2aJ",
+    "position": [
+      -1.3772943019866943,
+      0.05875343084335327,
+      -5.31152868270874
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.176332950592041,
+        0.05875343084335327,
+        -3.945502758026123
+      ],
+      "rotation": [
+        0.49999991059303284,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there any writing on the wall in the stairwell?",
+    "answer": "Yes, there is some writing on the wall.",
+    "category": "state",
+    "question_id": "e1f7d4ea-edbf-5de5-b103-a104cc294753",
+    "episode_history": "00619-R9fYpvCUkV7",
+    "position": [
+      -2.829723358154297,
+      -0.3809473514556885,
+      0.8732087016105652
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -13.001358032226562,
+        -0.3389286994934082,
+        4.763753890991211
+      ],
+      "rotation": [
+        0.8660253882408142,
+        0.0,
+        0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the lamp placed on the nightstand in the bedroom turned on?",
+    "answer": "No, it is tyrned off.",
+    "category": "state",
+    "question_id": "0a3b1608-30b0-533d-927c-e5f772de773d",
+    "episode_history": "00706-YHmAkqgwe2p",
+    "position": [
+      -9.120838165283203,
+      0.07948863506317139,
+      -2.1886134147644043
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.3239322006702423,
+        0.07948863506317139,
+        -3.5266008377075195
+      ],
+      "rotation": [
+        -1.0,
+        0.0,
+        -5.960464477539063e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the kitchen cabinets closed?",
+    "answer": "Yes, the kitchen cabinets are closed.",
+    "category": "state",
+    "question_id": "1d962c9c-0868-5b25-ac4b-9fa8826c0d73",
+    "episode_history": "00506-QVAA6zecMHu",
+    "position": [
+      6.331912994384766,
+      0.03892159461975098,
+      4.1711626052856445
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.303615093231201,
+        0.03892159461975098,
+        -3.570298194885254
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.5,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the window blind in the living room open?",
+    "answer": "Yes, the window blind is partially open.",
+    "category": "state",
+    "question_id": "a6cd05e2-46f0-5207-9fdb-9841bfcaab2a",
+    "episode_history": "00166-RaYrxWt5pR1",
+    "position": [
+      1.2249151468276978,
+      0.058402180671691895,
+      6.0758056640625
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.355051040649414,
+        0.058402180671691895,
+        8.533337593078613
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the lamp on the side table in the dining room turned on?",
+    "answer": "No, the lamp is off.",
+    "category": "state",
+    "question_id": "fc594031-eb88-5bbd-8879-25b009eadcc8",
+    "episode_history": "00706-YHmAkqgwe2p",
+    "position": [
+      0.1246737688779831,
+      0.07948863506317139,
+      -0.30558791756629944
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.6957268714904785,
+        0.07948863506317139,
+        -1.9012655019760132
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -5.960464477539063e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I close the kitchen window before leaving?",
+    "answer": "No, it is still open",
+    "category": "state",
+    "question_id": "be72d602-3a44-52fc-ac77-3bba85bdc413",
+    "episode_history": "00680-YmWinf3mhb5",
+    "position": [
+      3.1778855323791504,
+      0.11967906355857849,
+      -2.4113502502441406
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.1691694259643555,
+        0.0957542434334755,
+        -5.609752655029297
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the TV on in the living room?",
+    "answer": "No, the TV is off.",
+    "category": "state",
+    "question_id": "9c0ae116-e947-53b2-90ad-f31f2812556c",
+    "episode_history": "00256-92vYG1q49FY",
+    "position": [
+      3.1209611892700195,
+      -2.636651039123535,
+      -3.122356653213501
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.197835445404053,
+        -2.636651039123535,
+        -0.2850460112094879
+      ],
+      "rotation": [
+        0.7071067094802856,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I close the curtains in the living room before leaving?",
+    "answer": "Yes, the curtains are closed.",
+    "category": "state",
+    "question_id": "e97bbb15-7f1a-5c40-a106-fe8217474a40",
+    "episode_history": "00669-DNWbUAJYsPy",
+    "position": [
+      11.76063346862793,
+      0.07263270020484924,
+      1.1373636722564697
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.31156468391418457,
+        0.0757293850183487,
+        -1.0005075931549072
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the curtains open in the dining room?",
+    "answer": "No, the curtains are closed.",
+    "category": "state",
+    "question_id": "b8804b4e-384d-5ecf-a7b3-b44c860a9686",
+    "episode_history": "00829-QaLdnwvtxbs",
+    "position": [
+      0.08015509694814682,
+      0.13573911786079407,
+      -3.130991220474243
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.9708583354949951,
+        0.13573911786079407,
+        -0.8859903812408447
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I close the window before I left the living room?",
+    "answer": "Yes, the window is closed.",
+    "category": "state",
+    "question_id": "ebb085d9-3677-5cde-9cf9-cdc918169e2d",
+    "episode_history": "00096-6HRFAUDqpTb",
+    "position": [
+      3.5313193798065186,
+      -1.2071408033370972,
+      -1.4817554950714111
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        6.997270584106445,
+        -1.2071408033370972,
+        -5.110793113708496
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the washing machine door open?",
+    "answer": "Yes, the washing machine door is open.",
+    "category": "state",
+    "question_id": "6c6d6ba4-6f58-5d9d-aa7f-80198cfdc536",
+    "episode_history": "00143-5Kw4nGdqYtS",
+    "position": [
+      -1.7629369497299194,
+      -2.3581573963165283,
+      0.7108104228973389
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.1365821212530136,
+        -2.3581573963165283,
+        1.0858104228973389
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the kitchen tap running before I left?",
+    "answer": "No, the kitchen tap is turned off.",
+    "category": "state",
+    "question_id": "125b630e-61b7-5188-a38d-46164ffa8b1f",
+    "episode_history": "00890-6s7QHgap2fW",
+    "position": [
+      15.813471794128418,
+      0.09943583607673645,
+      0.24323031306266785
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        18.612512588500977,
+        0.09943583607673645,
+        -0.506770133972168
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the television on in the study?",
+    "answer": "No, it is turned off.",
+    "category": "state",
+    "question_id": "7097652d-05a2-5955-923b-be8e72ffd2d6",
+    "episode_history": "00746-RTV2n6fXB2w",
+    "position": [
+      3.2044031620025635,
+      0.09139084070920944,
+      7.0822930335998535
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.7991533279418945,
+        0.09139084070920944,
+        -0.5315126180648804
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.25881922245025635,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the door in the music store to the outside open?",
+    "answer": "No, the door is closed.",
+    "category": "state",
+    "question_id": "5febb7e6-8741-5c48-884d-d6aefbe28d6e",
+    "episode_history": "00384-ceJTwFNjqCt",
+    "position": [
+      -2.5464835166931152,
+      0.09312085807323456,
+      -0.501970648765564
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.812028408050537,
+        0.0370713509619236,
+        0.37302929162979126
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the kitchen lights on?",
+    "answer": "Yes, the kitchen lights are still on.",
+    "category": "state",
+    "question_id": "22c621b8-4bdf-5ec1-ace1-6ca6c1ecff56",
+    "episode_history": "00022-gmuS7Wgsbrx",
+    "position": [
+      8.840164184570312,
+      0.07139864563941956,
+      4.436888694763184
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.937953948974609,
+        0.07139864563941956,
+        -6.189099311828613
+      ],
+      "rotation": [
+        0.7071067094802856,
+        0.0,
+        -0.70710688829422,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the lamp on beside the bed in the bedroom?",
+    "answer": "Yes, the lamp is turned on.",
+    "category": "state",
+    "question_id": "ab5b8e7a-7cfc-5eee-836e-8cd0621f7558",
+    "episode_history": "00397-ZNanfzgCdm3",
+    "position": [
+      -11.308216094970703,
+      -0.18535275757312775,
+      -1.118178129196167
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -9.554398536682129,
+        -0.18535275757312775,
+        -0.01651337742805481
+      ],
+      "rotation": [
+        0.7071067690849304,
+        0.0,
+        -0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the door to the kitchen closed?",
+    "answer": "Yes, the kitchen door is closed.",
+    "category": "state",
+    "question_id": "f041c18f-d00b-5af5-89f7-4e78625f9fe7",
+    "episode_history": "00624-ooq3SnvC79d",
+    "position": [
+      -0.18908056616783142,
+      0.11453929543495178,
+      0.5526645183563232
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.8858661651611328,
+        0.11453929543495178,
+        11.340625762939453
+      ],
+      "rotation": [
+        -0.7071069478988647,
+        0.0,
+        -0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I open the sliding door in the living room before leaving the house?",
+    "answer": "No, the sliding door is closed.",
+    "category": "state",
+    "question_id": "6eb53f4d-affb-5f11-874a-763590cc5e44",
+    "episode_history": "00643-ggNAcMh8JPT",
+    "position": [
+      1.4001611471176147,
+      0.1174783706665039,
+      -0.6300316452980042
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.2081737518310547,
+        0.1174783706665039,
+        0.269487589597702
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the sliding door to the patio closed?",
+    "answer": "No, the sliding door is open.",
+    "category": "state",
+    "question_id": "a1c33f87-0eac-5b00-9e79-d1e3a97456e0",
+    "episode_history": "00466-xAHnY3QzFUN",
+    "position": [
+      -0.06449420005083084,
+      0.05698297917842865,
+      15.500632286071777
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.312876224517822,
+        0.05698297917842865,
+        13.668448448181152
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the painting depicts a scene with horses still hanging on the wall in the living room?",
+    "answer": "Yes, the painting is still on the wall.",
+    "category": "state",
+    "question_id": "347de256-de91-55fa-b564-e3cee1eef4a6",
+    "episode_history": "00272-kA2nG18hCAr",
+    "position": [
+      3.980558156967163,
+      -2.617232322692871,
+      0.1596287488937378
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        10.560685157775879,
+        -2.617232322692871,
+        2.6596288681030273
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I turn off the lights in the dining area?",
+    "answer": "No, the lights are on.",
+    "category": "state",
+    "question_id": "c9c09316-9990-5836-8b12-5bbaec1c45d3",
+    "episode_history": "00712-HZ2iMMBsBQ9",
+    "position": [
+      5.774786472320557,
+      0.1964448243379593,
+      0.4191280007362366
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.6922545433044434,
+        0.1964448243379593,
+        1.0441279411315918
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the kitchen light on when I left?",
+    "answer": "Yes, the kitchen light is still on.",
+    "category": "state",
+    "question_id": "1b864500-6a25-5f2c-876b-920adfbcf4f5",
+    "episode_history": "00873-bxsVRursffK",
+    "position": [
+      -5.295674800872803,
+      -2.975324869155884,
+      -3.401360034942627
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -8.41511058807373,
+        -2.975324869155884,
+        -4.492866516113281
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.25881898403167725,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave any food on the counter in the kitchen?",
+    "answer": "No, the counter is clear.",
+    "category": "state",
+    "question_id": "3c279d71-9fc8-502e-8572-f34433dc577b",
+    "episode_history": "00657-TSJmdttd2GV",
+    "position": [
+      2.646090507507324,
+      0.10629653930664062,
+      -8.212055206298828
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.350132942199707,
+        0.10629653930664062,
+        -1.5152422189712524
+      ],
+      "rotation": [
+        -0.866025447845459,
+        0.0,
+        0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the stairway light on?",
+    "answer": "Yes, the stairway light is on.",
+    "category": "state",
+    "question_id": "6da8b848-9633-53ec-937a-e97dd8aeebcf",
+    "episode_history": "00560-gjhYih4upQ9",
+    "position": [
+      2.4917092323303223,
+      -2.3712596893310547,
+      -3.184605598449707
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        6.489305019378662,
+        -2.3712596893310547,
+        -1.309605598449707
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there any shelves in the dining room?",
+    "answer": "Yes, there are several shelves.",
+    "category": "state",
+    "question_id": "e3438c17-773b-5890-83f3-2c202e91bb91",
+    "episode_history": "00410-v7DzfFFEpsD",
+    "position": [
+      11.42586898803711,
+      -3.0946311950683594,
+      -0.17432866990566254
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        12.233880996704102,
+        -3.0946311950683594,
+        0.7251905202865601
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the curtains open in the living room?",
+    "answer": "No, the curtains are closed.",
+    "category": "state",
+    "question_id": "31318e7e-db50-5e26-be2b-167e395aac57",
+    "episode_history": "00299-bdp1XNEdvmW",
+    "position": [
+      3.9644393920898438,
+      -0.008206576108932495,
+      -0.5239531993865967
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.414198398590088,
+        -0.008206576108932495,
+        -3.0121872425079346
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the window in the living room open or closed?",
+    "answer": "The window is closed.",
+    "category": "state",
+    "question_id": "a95a1801-1087-55f9-a3c1-0e37dd3046da",
+    "episode_history": "00871-VBzV5z6i1WS",
+    "position": [
+      4.616907119750977,
+      0.046541884541511536,
+      -9.272581100463867
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.881209373474121,
+        0.046541884541511536,
+        -4.79334831237793
+      ],
+      "rotation": [
+        -0.7071067690849304,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Did I leave the lounge door open when I last checked?",
+    "answer": "No, the kitchen door is closed.",
+    "category": "state",
+    "question_id": "ef3fc727-2751-55d7-9512-ad4e404c195e",
+    "episode_history": "00619-R9fYpvCUkV7",
+    "position": [
+      -2.8760712146759033,
+      2.8190526962280273,
+      0.7359768152236938
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.1930585354566574,
+        2.8190526962280273,
+        0.4859766960144043
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the curtains in the bedroom closed?",
+    "answer": "No, the curtains are open.",
+    "category": "state",
+    "question_id": "5dbf2394-9dde-5496-8eed-fa9876e4224e",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      1.4764535427093506,
+      0.018403440713882446,
+      -3.790102481842041
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.759183883666992,
+        0.018403440713882446,
+        -6.400751113891602
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the toilet paper located in the bathroom?",
+    "answer": "It's on the wall next to the toilet.",
+    "category": "location",
+    "question_id": "3ba00856-37df-5f47-ae09-0d74aa5b9128",
+    "episode_history": "00164-XfUxBGTFQQb",
+    "position": [
+      -2.162801504135132,
+      2.719700574874878,
+      2.6846065521240234
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.270143508911133,
+        2.719700574874878,
+        3.52070689201355
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the mirror in the living room?",
+    "answer": "It is next to the candles on the shelf.",
+    "category": "location",
+    "question_id": "7d588367-644d-522c-8cd4-a22fa4cfa825",
+    "episode_history": "00149-UuwwmrTsfBN",
+    "position": [
+      -4.523104190826416,
+      -2.9413034915924072,
+      -11.755353927612305
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.423048496246338,
+        -2.9413034915924072,
+        -9.52766227722168
+      ],
+      "rotation": [
+        0.70710688829422,
+        0.0,
+        -0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the sink located in the kitchen?",
+    "answer": "The sink is in the corner of the kitchen countertop.",
+    "category": "location",
+    "question_id": "17e0c22f-c39a-5888-b86b-32a893048a65",
+    "episode_history": "00109-GTV2Y73Sn5t",
+    "position": [
+      -4.606680870056152,
+      -2.7005503177642822,
+      -5.380244255065918
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -8.001167297363281,
+        -2.7005503177642822,
+        -0.5897399187088013
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -5.960464477539063e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where's the photo in the hallway?",
+    "answer": "It's hanging on the wall above the table.",
+    "category": "location",
+    "question_id": "fd67e3d4-2141-56c6-b3be-0454f9eaec41",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      4.299162864685059,
+      0.08834502846002579,
+      -4.157240867614746
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.5916316509246826,
+        0.08834502846002579,
+        -3.315734386444092
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is my favorite chair located in the bedroom?",
+    "answer": "It's near the window, next to the curtains.",
+    "category": "location",
+    "question_id": "227a7085-21a2-57c5-9a28-c82f4e859eda",
+    "episode_history": "00258-2Pc8W48bu21",
+    "position": [
+      8.397284507751465,
+      0.16767361760139465,
+      1.990203619003296
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        8.977941513061523,
+        0.16767361760139465,
+        6.156879425048828
+      ],
+      "rotation": [
+        -0.7071067094802856,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is my chair in the bedroom?",
+    "answer": "It's next to the window.",
+    "category": "location",
+    "question_id": "a1572698-9cdf-506e-b8f5-13ad767780f9",
+    "episode_history": "00835-q3zU7Yy5E5s",
+    "position": [
+      -6.470036506652832,
+      2.6352195739746094,
+      -2.864771842956543
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.760530948638916,
+        2.6352195739746094,
+        0.32206812500953674
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where did I put the sugar for my coffee in the kitchen?",
+    "answer": "The sugar is in the container next to the coffee maker.",
+    "category": "location",
+    "question_id": "2e09ecf8-f12d-522e-9768-6d976b4a3b4b",
+    "episode_history": "00267-gQ3xxshDiCz",
+    "position": [
+      -1.4780247211456299,
+      0.15884733200073242,
+      -3.3775696754455566
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.46904993057251,
+        0.15884733200073242,
+        -5.015257835388184
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the lamp situated in the bedroom?",
+    "answer": "It's next to the bedside table on the right.",
+    "category": "location",
+    "question_id": "16bdd6f2-e9de-58af-beb6-cb72c39a4f4c",
+    "episode_history": "00546-nS8T59Aw3sf",
+    "position": [
+      6.3116021156311035,
+      2.9554762840270996,
+      -2.775286912918091
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.729069709777832,
+        2.9554762840270996,
+        -3.400286912918091
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.4999999403953552,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the wall with the writing located?",
+    "answer": "It's in the stairwell, near the corner of the room.",
+    "category": "location",
+    "question_id": "29544417-1e4e-5e3e-91f2-0661f9775982",
+    "episode_history": "00619-R9fYpvCUkV7",
+    "position": [
+      -2.829723358154297,
+      -0.3809473514556885,
+      0.8732087016105652
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -13.001358032226562,
+        -0.3389286994934082,
+        4.763753890991211
+      ],
+      "rotation": [
+        0.8660253882408142,
+        0.0,
+        0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the door that leads to the backyard in the living room?",
+    "answer": "It's near the sofa.",
+    "category": "location",
+    "question_id": "5149dc49-1be7-5c8a-b46e-49c871e5c39f",
+    "episode_history": "00800-TEEsavR23oF",
+    "position": [
+      -2.508519172668457,
+      0.16337794065475464,
+      -6.981995105743408
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -10.926705360412598,
+        0.16337794065475464,
+        -1.4978816509246826
+      ],
+      "rotation": [
+        -0.7071070671081543,
+        0.0,
+        -0.7071064710617065,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the small table where I keep my plants in the dining room?",
+    "answer": "It's located beneath the windows.",
+    "category": "location",
+    "question_id": "a025ae4b-1d42-5181-b0df-22308b0c1e9f",
+    "episode_history": "00382-S7uMvxjBVZq",
+    "position": [
+      -5.752994537353516,
+      0.06446343660354614,
+      -2.150625705718994
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.6525139808654785,
+        0.06446343660354614,
+        -2.9586381912231445
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is my balcony located in relation to the bedroom?",
+    "answer": "The balcony is accessible through the sliding door in the bedroom.",
+    "category": "location",
+    "question_id": "598cd734-db9c-5369-a214-e78b15bc4b99",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      0.4617607295513153,
+      0.08834502846002579,
+      -3.432192325592041
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.919661521911621,
+        0.08834502846002579,
+        5.0117573738098145
+      ],
+      "rotation": [
+        -0.5000001788139343,
+        0.0,
+        -0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the lamp located in the living room?",
+    "answer": "It's on the side table next to the sofa.",
+    "category": "location",
+    "question_id": "5a58c8a8-ab41-5bbd-8a20-210f43ab9d7b",
+    "episode_history": "00143-5Kw4nGdqYtS",
+    "position": [
+      1.2273343801498413,
+      -2.3581573963165283,
+      0.8755469918251038
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.638690948486328,
+        -2.3581573963165283,
+        1.375546932220459
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the fireplace in the living room?",
+    "answer": "It's near the TV.",
+    "category": "location",
+    "question_id": "655a4011-17d7-5b79-8b86-57e21aeddfdf",
+    "episode_history": "00164-XfUxBGTFQQb",
+    "position": [
+      -7.365218639373779,
+      0.11970052123069763,
+      4.521057605743408
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.682206153869629,
+        0.11970052123069763,
+        4.271057605743408
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the cabinet in relation to the bed in the bedroom?",
+    "answer": "It's at the end of the bed.",
+    "category": "location",
+    "question_id": "f1ec2a95-d757-5a03-9e8e-cac574b29c75",
+    "episode_history": "00847-bCPU9suPUw9",
+    "position": [
+      4.041931629180908,
+      -2.5197770595550537,
+      -1.385650634765625
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.607867479324341,
+        -2.5197770595550537,
+        1.0604158639907837
+      ],
+      "rotation": [
+        -0.7071067094802856,
+        0.0,
+        -0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the lamp in the living room?",
+    "answer": "It's on the ground next to the sofa.",
+    "category": "location",
+    "question_id": "7a053797-6660-5b14-af60-f7ebffa7f763",
+    "episode_history": "00251-wsAYBFtQaL7",
+    "position": [
+      10.15868091583252,
+      0.18653297424316406,
+      -2.423804998397827
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.2860887050628662,
+        0.10041853785514832,
+        -3.3346049785614014
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.258819043636322,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where are the windows located in the hallway?",
+    "answer": "The windows are on the top part of the wall.",
+    "category": "location",
+    "question_id": "b65b192b-f054-55c2-931c-e5fa9e72eb11",
+    "episode_history": "00606-W16Bm4ysK8v",
+    "position": [
+      0.1812230348587036,
+      2.8644237518310547,
+      -6.789949417114258
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.472177028656006,
+        2.8644237518310547,
+        -6.395543575286865
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the TV located in the bedroom?",
+    "answer": "It's on top of the dresser against the wall.",
+    "category": "location",
+    "question_id": "4aaf78ec-40f5-519a-afcc-686358f4136e",
+    "episode_history": "00397-ZNanfzgCdm3",
+    "position": [
+      -9.348672866821289,
+      -0.18535275757312775,
+      1.7343027591705322
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -11.326507568359375,
+        -0.18535275757312775,
+        -0.7902160286903381
+      ],
+      "rotation": [
+        0.8660253882408142,
+        0.0,
+        0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where did I place the throw blanket in the living room?",
+    "answer": "It's draped over the arm of the sofa.",
+    "category": "location",
+    "question_id": "57bf5519-ff94-56a7-a1b7-e284452264c5",
+    "episode_history": "00203-VoVGtfYrpuQ",
+    "position": [
+      -4.508925437927246,
+      -1.84773588180542,
+      -3.2286458015441895
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.133925437927246,
+        -1.84773588180542,
+        1.1038858890533447
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is my office chair located in the kitchen?",
+    "answer": "It's near the countertop by the window.",
+    "category": "location",
+    "question_id": "eeb1c6c8-c41b-55ee-ab45-216632d6cb7a",
+    "episode_history": "00330-WhNyDTnd9g5",
+    "position": [
+      -0.7033897042274475,
+      0.13811512291431427,
+      -3.7268247604370117
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.8864028453826904,
+        0.19343972206115723,
+        0.0542643666267395
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the red storage bin I usually keep in the room?",
+    "answer": "It's on the floor near the white cabinet.",
+    "category": "location",
+    "question_id": "9005b77e-905b-5c61-a722-7c7f37527fd9",
+    "episode_history": "00234-nACV8wLu1u5",
+    "position": [
+      -0.41971078515052795,
+      3.064455270767212,
+      1.290749192237854
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.04471072554588318,
+        3.064455270767212,
+        -0.6087698340415955
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where did I place the welcome mat in the entryway?",
+    "answer": "It's positioned in front of the front door.",
+    "category": "location",
+    "question_id": "9265f963-fef4-51eb-ae5e-41868baadd63",
+    "episode_history": "00386-b3WpMbPFB6q",
+    "position": [
+      -9.376086235046387,
+      -3.0351719856262207,
+      2.8764328956604004
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.7645676136016846,
+        -3.0351719856262207,
+        0.618812084197998
+      ],
+      "rotation": [
+        0.7071065306663513,
+        0.0,
+        -0.7071070671081543,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where did I put the cutting board in the kitchen?",
+    "answer": "It's next to the sink on the counter.",
+    "category": "location",
+    "question_id": "8886ec82-1b6c-5ef7-b405-e9649d63e519",
+    "episode_history": "00173-qZ4B7U6XE5Y",
+    "position": [
+      -6.27614688873291,
+      -2.234609842300415,
+      3.647181272506714
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.626627445220947,
+        -2.234609842300415,
+        4.022181510925293
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the plant in the living room?",
+    "answer": "It is on the floor in the corner next to the TV.",
+    "category": "location",
+    "question_id": "d452d8d2-b0fd-5f07-8d87-db6e0bdc2e3f",
+    "episode_history": "00414-77mMEyxhs44",
+    "position": [
+      11.569587707519531,
+      0.16044098138809204,
+      1.1203513145446777
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        12.575841903686523,
+        0.16044098138809204,
+        -2.450253963470459
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the table in the bedroom?",
+    "answer": "It is near the bed.",
+    "category": "location",
+    "question_id": "f13b74fb-4cd3-5049-9f12-f77391d5fea4",
+    "episode_history": "00172-bB6nKqfsb1z",
+    "position": [
+      -2.7402048110961914,
+      0.11005091667175293,
+      11.428399085998535
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.0493316650390625,
+        0.11005091667175293,
+        4.939777851104736
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.25881901383399963,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the television located in the living room?",
+    "answer": "It is mounted above the fireplace.",
+    "category": "location",
+    "question_id": "4f39fbdd-4039-5f01-bb24-f469a9ce1f83",
+    "episode_history": "00810-CrMo8WxCyVb",
+    "position": [
+      -6.221739292144775,
+      -2.899935483932495,
+      9.270757675170898
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.23561909794807434,
+        -2.899935483932495,
+        2.824090003967285
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.2588192820549011,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the refrigerator located in the lounge?",
+    "answer": "It's near the counter.",
+    "category": "location",
+    "question_id": "b037b1d1-3ee5-55ba-8b65-9c2854fae916",
+    "episode_history": "00619-R9fYpvCUkV7",
+    "position": [
+      -2.8760712146759033,
+      2.8190526962280273,
+      0.7359768152236938
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.1930585354566574,
+        2.8190526962280273,
+        0.4859766960144043
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where is the toilet paper located in the bathroom?",
+    "answer": "It's on the wall beside the toilet.",
+    "category": "location",
+    "question_id": "3ba00856-37df-5f47-ae09-0d74aa5b9128",
+    "episode_history": "00241-h6nwVLpAKQz",
+    "position": [
+      1.445258617401123,
+      2.5986435413360596,
+      -4.938153266906738
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.945258617401123,
+        2.6516292095184326,
+        -8.737191200256348
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.258819043636322,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where's the mirror?",
+    "answer": "It's on the dresser.",
+    "category": "location",
+    "question_id": "98479224-70d1-5ea1-94b4-ffb906d30c54",
+    "episode_history": "00272-kA2nG18hCAr",
+    "position": [
+      6.913781642913818,
+      0.18276762962341309,
+      6.283044338226318
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.4186785221099854,
+        0.18276762962341309,
+        2.827737808227539
+      ],
+      "rotation": [
+        0.49999991059303284,
+        0.0,
+        0.8660255074501038,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where did I place the lamp in the bedroom?",
+    "answer": "It's next to the window, beside the curtains.",
+    "category": "location",
+    "question_id": "fcbffccb-585e-55e6-8992-e9eb47b1077a",
+    "episode_history": "00876-mv2HUxq3B53",
+    "position": [
+      2.0772347450256348,
+      0.050354525446891785,
+      4.751303672790527
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        11.055230140686035,
+        0.050354525446891785,
+        -1.589508056640625
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        5.960464477539063e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where are the sofas positioned in relation to the window in the living room?",
+    "answer": "The sofas are located right in front of the window.",
+    "category": "location",
+    "question_id": "b7d215a9-5cc7-5a4b-a9db-49ccb719117e",
+    "episode_history": "00166-RaYrxWt5pR1",
+    "position": [
+      1.2249151468276978,
+      0.058402180671691895,
+      6.0758056640625
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.355051040649414,
+        0.058402180671691895,
+        8.533337593078613
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Where did I place my water bottles in the living room?",
+    "answer": "They are on the wooden cabinet in the corner.",
+    "category": "location",
+    "question_id": "9102775b-434e-5456-9231-9939fbb68889",
+    "episode_history": "00407-NPHxDe6VeCc",
+    "position": [
+      11.836187362670898,
+      2.678539752960205,
+      -0.6971315145492554
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        15.766789436340332,
+        2.678539752960205,
+        -2.822131633758545
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.4999999403953552,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a bookshelf in the living room?",
+    "answer": "Yes, there is a bookshelf on the wall.",
+    "category": "existence",
+    "question_id": "6f564933-f5ca-59f9-aca6-7b1e12cdd046",
+    "episode_history": "00099-226REUyJh2K",
+    "position": [
+      3.203347682952881,
+      0.17153185606002808,
+      -2.6623542308807373
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.953347682952881,
+        0.17153185606002808,
+        -1.4793416261672974
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a decorative plant on the cabinet?",
+    "answer": "No.",
+    "category": "existence",
+    "question_id": "d7d5f0cb-6fc1-58c0-911a-4248bff71172",
+    "episode_history": "00744-1S7LAXRdDqK",
+    "position": [
+      -4.053698539733887,
+      0.19159936904907227,
+      -1.971208930015564
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -10.01779842376709,
+        0.19159936904907227,
+        -4.689503192901611
+      ],
+      "rotation": [
+        0.8660253286361694,
+        0.0,
+        0.5000002384185791,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a television in my bedroom?",
+    "answer": "No, there is not a television in the bedroom.",
+    "category": "existence",
+    "question_id": "7a1f50e2-56ad-5f8f-86ba-9d9016d7f4e2",
+    "episode_history": "00744-1S7LAXRdDqK",
+    "position": [
+      -4.8570780754089355,
+      -2.608400583267212,
+      -2.2061543464660645
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.9844817519187927,
+        -2.608400583267212,
+        -4.297660827636719
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a shower curtain in the bathroom?",
+    "answer": "Yes, there is.",
+    "category": "existence",
+    "question_id": "a2d83e17-564f-5b1c-a1c5-50c0a84c53d5",
+    "episode_history": "00744-1S7LAXRdDqK",
+    "position": [
+      -3.9610774517059326,
+      0.19159936904907227,
+      -3.097266674041748
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.086077690124512,
+        0.19159936904907227,
+        -2.130760431289673
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a window in the dining room that I can open?",
+    "answer": "Yes, there is a window that you can open.",
+    "category": "existence",
+    "question_id": "ebd2d576-9703-5339-9400-4a9882219a0a",
+    "episode_history": "00849-a8BtkwhxdRV",
+    "position": [
+      -3.516069173812866,
+      -1.8091915845870972,
+      1.4675143957138062
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.0381855964660645,
+        -1.8091915845870972,
+        -0.6775175929069519
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a carpet in the living room?",
+    "answer": "Yes, there is a grey carpet.",
+    "category": "existence",
+    "question_id": "7694bee9-1776-5cdc-8d93-fcc76a4ac438",
+    "episode_history": "00234-nACV8wLu1u5",
+    "position": [
+      8.310996055603027,
+      -2.7355449199676514,
+      -4.992231369018555
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.7499590516090393,
+        -2.7355449199676514,
+        0.02331295609474182
+      ],
+      "rotation": [
+        0.7071069478988647,
+        0.0,
+        0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there any pictures hanging in the kitchen?",
+    "answer": "Yes, there are pictures hanging on the wall near the window.",
+    "category": "existence",
+    "question_id": "17b874b5-b1d5-50ad-8303-91772caaed0d",
+    "episode_history": "00823-7MXmsvcQjpJ",
+    "position": [
+      -4.169090270996094,
+      -1.970360279083252,
+      -2.4938106536865234
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.559261322021484,
+        -1.970360279083252,
+        -4.72593879699707
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        0.2588191628456116,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a coffee table in front of the sofa in the living room?",
+    "answer": "Yes.",
+    "category": "existence",
+    "question_id": "3381d635-4776-54ff-b7da-999794913ba9",
+    "episode_history": "00861-GLAQ4DNUx5U",
+    "position": [
+      1.3419318199157715,
+      -1.5928866863250732,
+      1.857783555984497
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.535898208618164,
+        -1.5928866863250732,
+        6.652897834777832
+      ],
+      "rotation": [
+        -1.1920928955078125e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a rug in the living room?",
+    "answer": "Yes, there is a rug.",
+    "category": "existence",
+    "question_id": "ba7ab64f-5385-5464-8e21-1370c50894a6",
+    "episode_history": "00267-gQ3xxshDiCz",
+    "position": [
+      -1.0697040557861328,
+      0.15884733200073242,
+      -5.4435296058654785
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.493743896484375,
+        0.15884733200073242,
+        0.07201415300369263
+      ],
+      "rotation": [
+        2.8312206268310547e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a curtain rod above the window in the bedroom?",
+    "answer": "Yes.",
+    "category": "existence",
+    "question_id": "46784da8-b557-574a-8d35-ab604d7c1c7c",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      1.4764535427093506,
+      0.018403440713882446,
+      -3.790102481842041
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.759183883666992,
+        0.018403440713882446,
+        -6.400751113891602
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there any damage to the tiles in the bathroom?",
+    "answer": "No, there are no visible damages to the tiles.",
+    "category": "existence",
+    "question_id": "c20be63c-c21d-5803-8818-d47e506eba77",
+    "episode_history": "00404-QN2dRqwd84J",
+    "position": [
+      5.118119716644287,
+      0.1914040446281433,
+      1.4673312902450562
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.3617496490478516,
+        0.1914040446281433,
+        2.259687900543213
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a shower curtain in the bathroom?",
+    "answer": "No, there isn't.",
+    "category": "existence",
+    "question_id": "a2d83e17-564f-5b1c-a1c5-50c0a84c53d5",
+    "episode_history": "00745-yX5efd48dLf",
+    "position": [
+      6.481578826904297,
+      0.05998396873474121,
+      0.6407284736633301
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        8.288553237915039,
+        0.05998396873474121,
+        -0.5383163690567017
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.4999999701976776,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a view of the garden from the living room windows?",
+    "answer": "Yes, you can see the garden.",
+    "category": "existence",
+    "question_id": "2be59b3d-2bc3-5aed-8479-527fe5e252da",
+    "episode_history": "00843-DYehNKdT76V",
+    "position": [
+      -3.349370002746582,
+      0.1365068554878235,
+      0.24047285318374634
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.6823225021362305,
+        0.1365068554878235,
+        -5.411007881164551
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a coat rack in this hallway for my jacket?",
+    "answer": "No, there is no coat rack in the hallway.",
+    "category": "existence",
+    "question_id": "ebf926f2-a3ee-5054-8b5f-d43a169f1775",
+    "episode_history": "00386-b3WpMbPFB6q",
+    "position": [
+      -9.376086235046387,
+      -3.0351719856262207,
+      2.8764328956604004
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.7645676136016846,
+        -3.0351719856262207,
+        0.618812084197998
+      ],
+      "rotation": [
+        0.7071065306663513,
+        0.0,
+        -0.7071070671081543,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a rug in the hallway?",
+    "answer": "No, there is no rug in the hallway.",
+    "category": "existence",
+    "question_id": "6dd724c5-3256-5ca5-af12-b862cd11550e",
+    "episode_history": "00814-p53SfW6mjZe",
+    "position": [
+      0.2775455713272095,
+      -2.9951868057250977,
+      7.430167198181152
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.496973991394043,
+        -2.9951868057250977,
+        2.472635507583618
+      ],
+      "rotation": [
+        0.8660253286361694,
+        0.0,
+        0.5000001788139343,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a bookshelf in the bedroom where I can keep my books?",
+    "answer": "No, there isn't a bookshelf in the bedroom.",
+    "category": "existence",
+    "question_id": "35a309a5-56bd-5932-8122-0b07dafd6da1",
+    "episode_history": "00591-JptJPosx1Z6",
+    "position": [
+      -4.143729209899902,
+      0.21536138653755188,
+      -9.605834007263184
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        12.169889450073242,
+        0.16929110884666443,
+        -12.937798500061035
+      ],
+      "rotation": [
+        0.7071069478988647,
+        0.0,
+        -0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there any light switches are there near the door in the living room?",
+    "answer": "There is one light switch on the wall.",
+    "category": "existence",
+    "question_id": "c2b745be-b939-54b8-bc03-24f2c9163089",
+    "episode_history": "00267-gQ3xxshDiCz",
+    "position": [
+      -1.0697040557861328,
+      0.15884733200073242,
+      -5.4435296058654785
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.493743896484375,
+        0.15884733200073242,
+        0.07201415300369263
+      ],
+      "rotation": [
+        2.8312206268310547e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a refrigerator visible in the kitchen?",
+    "answer": "Yes, there is a refrigerator in the kitchen.",
+    "category": "existence",
+    "question_id": "e059a2bd-4ad7-5997-9040-129647efce62",
+    "episode_history": "00848-ziup5kvtCCR",
+    "position": [
+      -6.1433563232421875,
+      0.021223172545433044,
+      3.6166324615478516
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.180574893951416,
+        0.021223172545433044,
+        2.6148526668548584
+      ],
+      "rotation": [
+        -0.8660253286361694,
+        0.0,
+        0.5000001788139343,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a fruit bowl on the kitchen island?",
+    "answer": "No, there is no fruit bowl on the kitchen island.",
+    "category": "existence",
+    "question_id": "b405faa8-285b-5ab9-8c02-32cca56f0bba",
+    "episode_history": "00022-gmuS7Wgsbrx",
+    "position": [
+      8.840164184570312,
+      0.07139864563941956,
+      4.436888694763184
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.937953948974609,
+        0.07139864563941956,
+        -6.189099311828613
+      ],
+      "rotation": [
+        0.7071067094802856,
+        0.0,
+        -0.70710688829422,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a coat rack in the hallway for my jackets?",
+    "answer": "No, there is no coat rack.",
+    "category": "existence",
+    "question_id": "5e973412-efa5-5535-afc0-a676648cc5b7",
+    "episode_history": "00758-HfMobPm86Xn",
+    "position": [
+      -14.82496166229248,
+      0.14596408605575562,
+      13.58111572265625
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -13.44996166229248,
+        0.14596408605575562,
+        4.016536235809326
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.258819043636322,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a plant near the window in the bedroom?",
+    "answer": "Yes, there is a plant.",
+    "category": "existence",
+    "question_id": "a1c5cd38-1005-5faa-b679-f761260501dc",
+    "episode_history": "00606-W16Bm4ysK8v",
+    "position": [
+      0.4961794316768646,
+      2.8644237518310547,
+      -4.627600193023682
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.1382222175598145,
+        2.8644237518310547,
+        2.896480083465576
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a clock on the wall in the study?",
+    "answer": "No, there isn't a clock on the wall.",
+    "category": "existence",
+    "question_id": "afd0ed8b-0bdb-5f87-abdc-c558fd08b0d2",
+    "episode_history": "00813-svBbv1Pavdk",
+    "position": [
+      4.9564619064331055,
+      0.07754743099212646,
+      -0.5091840624809265
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.24590659141540527,
+        0.07754743099212646,
+        -1.003429889678955
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.25881901383399963,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a plant in the bedroom to add some greenery?",
+    "answer": "No.",
+    "category": "existence",
+    "question_id": "08975265-552c-5e8f-ba33-49228eaf779c",
+    "episode_history": "00720-8B43pG641ff",
+    "position": [
+      -7.870316982269287,
+      3.8738224506378174,
+      6.685809135437012
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.495316982269287,
+        3.853027820587158,
+        7.835328578948975
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a rug on the floor in my study?",
+    "answer": "No, there is no rug on the floor.",
+    "category": "existence",
+    "question_id": "50174176-0ef5-5606-a733-92a8ce3ab0de",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      2.119546890258789,
+      0.09660491347312927,
+      -0.4164654016494751
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.8270792961120605,
+        0.08834502846002579,
+        5.389142990112305
+      ],
+      "rotation": [
+        -0.5000001192092896,
+        0.0,
+        0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a curtain hanging next to the window in the dining room?",
+    "answer": "No, there is no curtain.",
+    "category": "existence",
+    "question_id": "d3ca8117-0d26-5b97-b85e-478425a092cd",
+    "episode_history": "00880-Nfvxx8J5NCo",
+    "position": [
+      -4.921243667602539,
+      0.1808570772409439,
+      -2.317560911178589
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -14.985136985778809,
+        0.1808570772409439,
+        1.4606398344039917
+      ],
+      "rotation": [
+        -0.7071067094802856,
+        0.0,
+        -0.70710688829422,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a fruit bowl on the kitchen counter?",
+    "answer": "No, there isn't a fruit bowl on the counter.",
+    "category": "existence",
+    "question_id": "477aeb26-bee2-55eb-b8bd-d31f3ff4b85c",
+    "episode_history": "00444-sX9xad6ULKc",
+    "position": [
+      7.66624641418457,
+      0.08200240880250931,
+      -0.35326939821243286
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        9.28014087677002,
+        0.08200240880250931,
+        -3.041001796722412
+      ],
+      "rotation": [
+        0.25881895422935486,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a laundry basket in the laundry room?",
+    "answer": "No, there isn't a laundry basket.",
+    "category": "existence",
+    "question_id": "a80e0ab9-f7fb-56ef-96c2-e00790f2b83d",
+    "episode_history": "00813-svBbv1Pavdk",
+    "position": [
+      4.091121673583984,
+      0.07754743099212646,
+      -2.218111276626587
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.3952857255935669,
+        0.07754743099212646,
+        3.567103862762451
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a shelf or a table in the corner of the dining room?",
+    "answer": "No, there is no shelf or table in the corner.",
+    "category": "existence",
+    "question_id": "0abb32c2-aef9-5300-91fe-2e31a1f7c69f",
+    "episode_history": "00813-svBbv1Pavdk",
+    "position": [
+      4.326363563537598,
+      0.07754743099212646,
+      3.6269147396087646
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.871853828430176,
+        0.07754743099212646,
+        0.3304039239883423
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a window in the hallway that lets in natural light?",
+    "answer": "No, there is no window in the hallway.",
+    "category": "existence",
+    "question_id": "cc4d6266-c630-5219-b82d-d57633baacda",
+    "episode_history": "00832-qyAac8rV8Zk",
+    "position": [
+      -0.5928300619125366,
+      0.01920294761657715,
+      3.274118661880493
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.7178300619125366,
+        0.01920294761657715,
+        -0.9423877000808716
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a whiteboard in the lab where I can write my notes?",
+    "answer": "Yes, there is a whiteboard in the lab.",
+    "category": "existence",
+    "question_id": "0edbb4a5-662b-59c0-97d2-22ae12e077a9",
+    "episode_history": "00662-aRKASs4e8j1",
+    "position": [
+      7.155906677246094,
+      0.19740638136863708,
+      -6.46432638168335
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.307828903198242,
+        0.19740638136863708,
+        1.2186861038208008
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a console table at the end of the hallway?",
+    "answer": "Yes, there is a console table at the end of the hallway.",
+    "category": "existence",
+    "question_id": "5e0e187a-23d4-5575-8947-0d6b628ddf65",
+    "episode_history": "00723-hWDDQnSDMXb",
+    "position": [
+      2.21374249458313,
+      0.4414520263671875,
+      1.9182262420654297
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.6790274381637573,
+        0.4414520263671875,
+        5.801429271697998
+      ],
+      "rotation": [
+        0.25881925225257874,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a lamp on the table beside the wall in the bedroom?",
+    "answer": "No, there is no lamp present.",
+    "category": "existence",
+    "question_id": "07ae119e-5ef1-51fa-a745-9a41c532b611",
+    "episode_history": "00738-GPyDUnjwZQy",
+    "position": [
+      -2.662749767303467,
+      2.815958023071289,
+      0.09747558832168579
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.598710060119629,
+        2.8473377227783203,
+        -1.8875890970230103
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a balcony outside the sliding door in the dining room?",
+    "answer": "Yes, there is a balcony outside the sliding door.",
+    "category": "existence",
+    "question_id": "4f6c098d-d6d5-54fd-8d21-35f2ac5472e5",
+    "episode_history": "00810-CrMo8WxCyVb",
+    "position": [
+      -6.986170768737793,
+      -2.899935483932495,
+      7.975928783416748
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.557184100151062,
+        -2.899935483932495,
+        4.399892807006836
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a shower curtain in the bathroom?",
+    "answer": "Yes, there is a shower curtain.",
+    "category": "existence",
+    "question_id": "a2d83e17-564f-5b1c-a1c5-50c0a84c53d5",
+    "episode_history": "00592-CthA7sQNTPK",
+    "position": [
+      1.6104713678359985,
+      0.0263671875,
+      -0.7560847997665405
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.4220352172851562,
+        0.0263671875,
+        1.5447285175323486
+      ],
+      "rotation": [
+        -0.2588188946247101,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there any paintings hanging on the walls in the hallway?",
+    "answer": "Yes, there are several paintings on the wall.",
+    "category": "existence",
+    "question_id": "5e53abd1-f310-5b46-8756-c7ce6460944c",
+    "episode_history": "00880-Nfvxx8J5NCo",
+    "position": [
+      -10.390357971191406,
+      0.1808570772409439,
+      5.809966087341309
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.818695068359375,
+        0.1808570772409439,
+        0.04766201972961426
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a coffee table in front of the sofa in the living room?",
+    "answer": "No, there is no coffee table.",
+    "category": "existence",
+    "question_id": "3381d635-4776-54ff-b7da-999794913ba9",
+    "episode_history": "00397-ZNanfzgCdm3",
+    "position": [
+      -5.536002159118652,
+      0.19728787243366241,
+      2.0860190391540527
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.786002159118652,
+        0.22012896835803986,
+        0.15300631523132324
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a shoe rack in the hallway for me to store my shoes?",
+    "answer": "No, there is no shoe rack.",
+    "category": "existence",
+    "question_id": "3aa87e1e-41e8-55b9-9337-c49fc5439f45",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      -2.3020689487457275,
+      0.079173743724823,
+      20.79353904724121
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.174938678741455,
+        0.079173743724823,
+        26.008506774902344
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a window in the living room?",
+    "answer": "Yes, there is a window beside the curtain.",
+    "category": "existence",
+    "question_id": "db798bfb-9b5f-5cb2-b9ef-f20c938ab2c3",
+    "episode_history": "00023-zepmXAdrpjR",
+    "position": [
+      8.494437217712402,
+      0.12750515341758728,
+      6.60094690322876
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.4591617584228516,
+        0.12750515341758728,
+        1.9152593612670898
+      ],
+      "rotation": [
+        0.8660252094268799,
+        0.0,
+        0.5000004172325134,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a shoe rack in the closet in the cloakroom?",
+    "answer": "No.",
+    "category": "existence",
+    "question_id": "5fb57ab4-0dc2-50a9-afee-b31b8975a8a5",
+    "episode_history": "00238-j6fHrce9pHR",
+    "position": [
+      -4.424798965454102,
+      0.0835769772529602,
+      -1.8977843523025513
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        8.971324920654297,
+        0.0835769772529602,
+        3.6783101558685303
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there an air conditioning in the kitchen?",
+    "answer": "Yes.",
+    "category": "existence",
+    "question_id": "4aab4a2d-3bef-5c08-87bd-9ffae4bbd672",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      10.786378860473633,
+      0.1550237238407135,
+      -4.719337463378906
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        10.786378860473633,
+        0.0857379287481308,
+        -3.7193374633789062
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a bookshelf in the corner of the bedroom?",
+    "answer": "No, there is no bookshelf in that corner.",
+    "category": "existence",
+    "question_id": "0c13b8d7-46db-5fef-be74-9c9b481e987c",
+    "episode_history": "00844-q5QZSEeHe5g",
+    "position": [
+      3.2759859561920166,
+      3.353877067565918,
+      -4.398099422454834
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.05290922522544861,
+        3.353877067565918,
+        -6.9806318283081055
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a doorbell on the front door in the entryway?",
+    "answer": "No, there is no doorbell.",
+    "category": "existence",
+    "question_id": "5cc549f1-1900-5476-b899-29055f6a1c44",
+    "episode_history": "00706-YHmAkqgwe2p",
+    "position": [
+      -11.956056594848633,
+      0.07948863506317139,
+      1.4864455461502075
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.7659012079238892,
+        0.07948863506317139,
+        -0.15304572880268097
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a clock in this living room to check the time?",
+    "answer": "No, there is no clock in this room.",
+    "category": "existence",
+    "question_id": "b1bc99ba-f29f-5eaa-9d2c-f969af7c367d",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      0.25119349360466003,
+      1.0791736841201782,
+      4.107471942901611
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.9372092485427856,
+        1.0791736841201782,
+        7.214523792266846
+      ],
+      "rotation": [
+        -2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a bookshelf in the study?",
+    "answer": "No, there isn't a bookshelf in the study.",
+    "category": "existence",
+    "question_id": "aad7f463-e86b-5632-bff9-a32ae281ec6d",
+    "episode_history": "00810-CrMo8WxCyVb",
+    "position": [
+      1.3279999494552612,
+      -2.899935483932495,
+      4.441991329193115
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.199864864349365,
+        -2.899935483932495,
+        9.19091796875
+      ],
+      "rotation": [
+        0.25881901383399963,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a flower vase on the side table in the living room?",
+    "answer": "Yes, there is a flower vase on the side table.",
+    "category": "existence",
+    "question_id": "a9460c06-e298-5aeb-ac92-1f5182e814c3",
+    "episode_history": "00149-UuwwmrTsfBN",
+    "position": [
+      1.068730354309082,
+      -2.9413034915924072,
+      -2.9295642375946045
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.818730354309082,
+        -2.9413034915924072,
+        -9.862576484680176
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the tablecloth on the dining table?",
+    "answer": "There is no tablecloth on the dining table.",
+    "category": "object",
+    "question_id": "9ad82c7c-0615-5cc2-866b-f60577d74f1e",
+    "episode_history": "00155-iLDo95ZbDJq",
+    "position": [
+      -0.33497363328933716,
+      0.11437656730413437,
+      0.6999943256378174
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.8633983135223389,
+        0.11437656730413437,
+        1.145664930343628
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -8.940696716308594e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the bedspread on the bed in the bedroom?",
+    "answer": "The bedspread is yellow.",
+    "category": "object",
+    "question_id": "639bec55-5535-5a18-8a4a-49c362ca57ec",
+    "episode_history": "00256-92vYG1q49FY",
+    "position": [
+      -1.930924892425537,
+      -2.636651039123535,
+      3.2848403453826904
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.4870484471321106,
+        -2.649388313293457,
+        7.682515621185303
+      ],
+      "rotation": [
+        -0.4999999403953552,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the blinds in the kitchen?",
+    "answer": "The blinds are a light brown color.",
+    "category": "object",
+    "question_id": "9c91b980-71bb-5a4d-acdd-67225e7f39cd",
+    "episode_history": "00099-226REUyJh2K",
+    "position": [
+      0.75474613904953,
+      0.17153185606002808,
+      0.9022052884101868
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        16.45922088623047,
+        0.17153185606002808,
+        6.729372501373291
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the white object next to the sliding doors?",
+    "answer": "It is a lamp.",
+    "category": "object",
+    "question_id": "fdf14ece-f262-5bd1-b672-37d2e912c0df",
+    "episode_history": "00188-dQrLTxHvLXU",
+    "position": [
+      -0.34492775797843933,
+      -0.2789143919944763,
+      -6.244492530822754
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.9027700424194336,
+        -0.3177868127822876,
+        -0.020188167691230774
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        -0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the curtains in the living room?",
+    "answer": "They are predominantly red with floral designs.",
+    "category": "object",
+    "question_id": "d00dcada-c3a1-56b1-a644-346eb469171b",
+    "episode_history": "00835-q3zU7Yy5E5s",
+    "position": [
+      -5.632645130157471,
+      0.03521956503391266,
+      2.6953964233398438
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -9.547003746032715,
+        0.03521956503391266,
+        0.9350972771644592
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What's the yellow thing on the bed in the bedroom?",
+    "answer": "It's a blanket.",
+    "category": "object",
+    "question_id": "f0222273-9c3f-5a89-8a16-623b31696bda",
+    "episode_history": "00262-1xGrZPxG1Hz",
+    "position": [
+      -1.8544447422027588,
+      2.5107767581939697,
+      -0.09195047616958618
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.9794447422027588,
+        2.5107767581939697,
+        0.37455591559410095
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the welcome mat at the front door?",
+    "answer": "The welcome mat is black.",
+    "category": "object",
+    "question_id": "dc6cc891-f05b-51f4-8ea3-47888bafcec9",
+    "episode_history": "00109-GTV2Y73Sn5t",
+    "position": [
+      -6.2618088722229,
+      -2.7005503177642822,
+      0.8252878785133362
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.6370625495910645,
+        -2.7005503177642822,
+        -2.9898014068603516
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the item on the wall above the fireplace in the living room?",
+    "answer": "It's a piece of artwork.",
+    "category": "object",
+    "question_id": "b2bd8b69-fbc5-52db-942d-7b5f2a30d9aa",
+    "episode_history": "00366-fxbzYAGkrtm",
+    "position": [
+      -3.4250383377075195,
+      -3.1826224327087402,
+      7.795860767364502
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.8985189199447632,
+        -3.1826224327087402,
+        9.13736629486084
+      ],
+      "rotation": [
+        0.49999991059303284,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the black object on the wall in the hallway?",
+    "answer": "It's a wall sign with motivational text.",
+    "category": "object",
+    "question_id": "349c991d-fbee-5002-8db5-5b4d7700056e",
+    "episode_history": "00173-qZ4B7U6XE5Y",
+    "position": [
+      -5.184817790985107,
+      0.1653902530670166,
+      0.11375553160905838
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.1848177909851074,
+        0.1653902530670166,
+        2.668915271759033
+      ],
+      "rotation": [
+        -0.9659258723258972,
+        0.0,
+        0.25881895422935486,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is that framed item hanging on the wall in the bedroom?",
+    "answer": "It's a piece of artwork.",
+    "category": "object",
+    "question_id": "4300e36e-403f-594f-8277-b3b25828dcf0",
+    "episode_history": "00823-7MXmsvcQjpJ",
+    "position": [
+      -0.21765123307704926,
+      4.629639625549316,
+      -2.559316635131836
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.623854875564575,
+        4.629639625549316,
+        -1.5347973108291626
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the carpet in the living room?",
+    "answer": "The carpet is gray.",
+    "category": "object",
+    "question_id": "c3861d9f-ec7d-5676-8f78-fbd289daeef4",
+    "episode_history": "00222-g8Xrdbe9fir",
+    "position": [
+      -0.542421817779541,
+      0.16506898403167725,
+      4.80180549621582
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.588494777679443,
+        0.16506898403167725,
+        5.377048492431641
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        -0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the material of the countertop in my kitchen?",
+    "answer": "It is made of dark stone.",
+    "category": "object",
+    "question_id": "5b392c96-0f18-5b64-b2d3-954db3037a88",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      -2.502903938293457,
+      0.1777835488319397,
+      8.731405258178711
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.9037160873413086,
+        0.079173743724823,
+        18.07948112487793
+      ],
+      "rotation": [
+        -0.258819043636322,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the blue object near the bunk bed?",
+    "answer": "It's a chair.",
+    "category": "object",
+    "question_id": "44f3f84f-3563-5149-8118-fedaab4fda5d",
+    "episode_history": "00299-bdp1XNEdvmW",
+    "position": [
+      1.008233904838562,
+      0.19179342687129974,
+      6.7477827072143555
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.263774871826172,
+        0.19179342687129974,
+        2.5063529014587402
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.4999999403953552,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the object hanging from the ceiling?",
+    "answer": "It's a light fixture.",
+    "category": "object",
+    "question_id": "6c341773-e52a-50d3-b00e-37071644a999",
+    "episode_history": "00222-g8Xrdbe9fir",
+    "position": [
+      9.985655784606934,
+      -1.034930944442749,
+      2.410053253173828
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        12.059209823608398,
+        -1.034930944442749,
+        3.7515597343444824
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What kind of furniture is positioned next to the window?",
+    "answer": "There are two chairs and a small ottoman next to the window.",
+    "category": "object",
+    "question_id": "9afa949e-2254-56b2-a962-59911eecfca1",
+    "episode_history": "00750-E1NrAhMoqvB",
+    "position": [
+      6.438672065734863,
+      0.06217825412750244,
+      3.852320909500122
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        11.213191032409668,
+        0.06217825412750244,
+        2.057859420776367
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.25881892442703247,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the blue item placed on the nightstand?",
+    "answer": "It's a lamp.",
+    "category": "object",
+    "question_id": "52ac0b19-ab52-5cda-9658-03932b8f3b9a",
+    "episode_history": "00135-HeSYRw7eMtG",
+    "position": [
+      -3.075312614440918,
+      3.2445802688598633,
+      -6.368801116943359
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.575312614440918,
+        3.199007034301758,
+        -2.2527759075164795
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the green object on the coffee table?",
+    "answer": "It's a small potted plant.",
+    "category": "object",
+    "question_id": "e4bfb26b-ea6d-5abd-87a5-4da1c2167030",
+    "episode_history": "00234-nACV8wLu1u5",
+    "position": [
+      8.310996055603027,
+      -2.7355449199676514,
+      -4.992231369018555
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.7499590516090393,
+        -2.7355449199676514,
+        0.02331295609474182
+      ],
+      "rotation": [
+        0.7071069478988647,
+        0.0,
+        0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the light fixture hanging from the ceiling in the living room?",
+    "answer": "It's a ceiling fan.",
+    "category": "object",
+    "question_id": "a4042764-a2e9-581a-8b88-fa04d5f10110",
+    "episode_history": "00847-bCPU9suPUw9",
+    "position": [
+      3.263737916946411,
+      0.08022284507751465,
+      0.5067743062973022
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.696750640869141,
+        0.08022284507751465,
+        0.7567743062973022
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the door handles on the front door?",
+    "answer": "They are black.",
+    "category": "object",
+    "question_id": "78b0dc27-2e13-58ea-8e30-ab4405e2a941",
+    "episode_history": "00177-VSxVP19Cdyw",
+    "position": [
+      10.665847778320312,
+      0.028199851512908936,
+      1.0814779996871948
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        8.020368576049805,
+        0.028199851512908936,
+        -4.949009895324707
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What kind of decorative piece is on the left side of the mantelpiece?",
+    "answer": "It's a pot of plant.",
+    "category": "object",
+    "question_id": "3aa8efaf-095a-5cab-97d7-3ae65e8ed228",
+    "episode_history": "00569-YJDUB7hWg9h",
+    "position": [
+      -8.25411319732666,
+      0.16193345189094543,
+      -1.0587831735610962
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -9.928149223327637,
+        0.21057741343975067,
+        -2.4583022594451904
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the material of the counter in the living room?",
+    "answer": "It is made of dark stone.",
+    "category": "object",
+    "question_id": "e2e403a5-0c85-57e0-850a-b768dcd0e0ce",
+    "episode_history": "00539-zUG6FL9TYeR",
+    "position": [
+      -4.021696090698242,
+      -0.4827690124511719,
+      7.3395819664001465
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.188297748565674,
+        -0.4827690124511719,
+        6.654744625091553
+      ],
+      "rotation": [
+        -1.1920928955078125e-07,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the black piece against the wall in the bedroom?",
+    "answer": "It's a TV.",
+    "category": "object",
+    "question_id": "5729f6e0-7ea0-5e3f-8626-5395ccd16b30",
+    "episode_history": "00397-ZNanfzgCdm3",
+    "position": [
+      -11.026100158691406,
+      -0.18535275757312775,
+      0.060382179915905
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -11.276100158691406,
+        -0.18535275757312775,
+        -1.1226305961608887
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What do the shelves in the living room contain?",
+    "answer": "The shelves contain an assortment of books and various decorative items.",
+    "category": "object",
+    "question_id": "e3962f3a-51b5-5ba2-81ed-0b15f9bcdcf0",
+    "episode_history": "00256-92vYG1q49FY",
+    "position": [
+      3.1209611892700195,
+      -2.636651039123535,
+      -3.122356653213501
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.197835445404053,
+        -2.636651039123535,
+        -0.2850460112094879
+      ],
+      "rotation": [
+        0.7071067094802856,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the grand piano in the living room?",
+    "answer": "It is red.",
+    "category": "object",
+    "question_id": "dcb16d13-de17-512a-91d3-09e4bd456af9",
+    "episode_history": "00099-226REUyJh2K",
+    "position": [
+      -7.632801055908203,
+      0.17153185606002808,
+      6.798635482788086
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.5821975469589233,
+        0.17153185606002808,
+        0.9223271608352661
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.2588188648223877,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is that small black object hanging next to the window in dining room?",
+    "answer": "It's a curtain tieback.",
+    "category": "object",
+    "question_id": "e4e80394-fb9e-558b-a7e9-b3026d8765d2",
+    "episode_history": "00820-mL8ThkuaVTM",
+    "position": [
+      4.880635738372803,
+      0.023992061614990234,
+      -0.4678697884082794
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        6.696135520935059,
+        0.023992061614990234,
+        1.1423828601837158
+      ],
+      "rotation": [
+        0.25881901383399963,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the blue item I see on the couch?",
+    "answer": "It's a throw pillow.",
+    "category": "object",
+    "question_id": "c3ea8a50-5b88-5d3f-ba80-bff19b5d74e8",
+    "episode_history": "00241-h6nwVLpAKQz",
+    "position": [
+      1.4459657669067383,
+      -0.0013566017150878906,
+      -8.665881156921387
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.378978729248047,
+        -0.0013566017150878906,
+        -4.183829307556152
+      ],
+      "rotation": [
+        -0.5,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the decorative item on the wall above the blue chair?",
+    "answer": "I is a set of framed paintings.",
+    "category": "object",
+    "question_id": "b9ae4096-97c6-5175-80dd-8ed22c5160c7",
+    "episode_history": "00591-JptJPosx1Z6",
+    "position": [
+      -3.46095871925354,
+      0.16929110884666443,
+      -12.625099182128906
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.210958957672119,
+        0.20971965789794922,
+        -9.57606315612793
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is that silver item sitting near the sink?",
+    "answer": "It's a mirror.",
+    "category": "object",
+    "question_id": "ff7951fe-dcce-591a-b145-d5d082b7579e",
+    "episode_history": "00732-Z2DQddYp1fn",
+    "position": [
+      -0.5399582982063293,
+      0.15226435661315918,
+      -8.278474807739258
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.2899582386016846,
+        0.15226435661315918,
+        -8.278474807739258
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the brown piece of furniture next to the door in the bedroom?",
+    "answer": "It's a nightstand.",
+    "category": "object",
+    "question_id": "5a1621c2-5e80-5674-8648-ae09be376e61",
+    "episode_history": "00238-j6fHrce9pHR",
+    "position": [
+      8.973444938659668,
+      0.0835769772529602,
+      3.517866849899292
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.875368118286133,
+        0.0835769772529602,
+        6.88389253616333
+      ],
+      "rotation": [
+        0.2588191032409668,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the blue item hanging near the shower?",
+    "answer": "It's a shower curtain.",
+    "category": "object",
+    "question_id": "2b42965b-9685-5ea2-ae22-a3941da1389c",
+    "episode_history": "00696-DsEJeNPcZtE",
+    "position": [
+      4.17252254486084,
+      2.8040599822998047,
+      -12.54592514038086
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.5574941635131836,
+        2.8040599822998047,
+        -11.977131843566895
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the object next to the plant on the floor in the dining room?",
+    "answer": "It appears to be just the plant; there are no other objects next to it.",
+    "category": "object",
+    "question_id": "f8ea5735-ca8d-55de-93d5-cc297b960df2",
+    "episode_history": "00813-svBbv1Pavdk",
+    "position": [
+      4.326363563537598,
+      0.07754743099212646,
+      3.6269147396087646
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.871853828430176,
+        0.07754743099212646,
+        0.3304039239883423
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the lamp next to the sofa in the living room?",
+    "answer": "The lamp is white.",
+    "category": "object",
+    "question_id": "5469a61e-5f6c-5153-9251-dc458a37e613",
+    "episode_history": "00401-H8rQCnvBgo6",
+    "position": [
+      4.259788513183594,
+      0.1905980259180069,
+      -4.3253092765808105
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.473717451095581,
+        0.1905980259180069,
+        -4.256193161010742
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the shape of the hanging light fixture in the hallway?",
+    "answer": "It is spherical in shape.",
+    "category": "object",
+    "question_id": "c07b8309-33fe-5037-8a5a-fcd6b7299fcc",
+    "episode_history": "00262-1xGrZPxG1Hz",
+    "position": [
+      -1.983219861984253,
+      0.11077675223350525,
+      4.345291614532471
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.483219861984253,
+        0.11077675223350525,
+        2.229266405105591
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the image of in the picture frame near the entrance door?",
+    "answer": "It appears to be a landscape painting.",
+    "category": "object",
+    "question_id": "75442929-5c02-575c-8542-c86a9a48bc0e",
+    "episode_history": "00251-wsAYBFtQaL7",
+    "position": [
+      -7.855799674987793,
+      0.01446029543876648,
+      0.8641600012779236
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.950954437255859,
+        0.028191741555929184,
+        -3.6499574184417725
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        0.2588191330432892,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the item on the wall near the shelf in the dining room?",
+    "answer": "It's a clock.",
+    "category": "object",
+    "question_id": "6bea1e1a-d144-5625-9168-67a1bb298133",
+    "episode_history": "00238-j6fHrce9pHR",
+    "position": [
+      11.925779342651367,
+      0.0835769772529602,
+      6.668251037597656
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.241344690322876,
+        0.0835769772529602,
+        1.2193164825439453
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the round object on the floor in the kitchen?",
+    "answer": "It's a carpet.",
+    "category": "object",
+    "question_id": "ccc65f70-0b87-59fa-9e72-c6e4912cbea3",
+    "episode_history": "00164-XfUxBGTFQQb",
+    "position": [
+      -1.0403906106948853,
+      0.11970052123069763,
+      0.4443836212158203
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.689909934997559,
+        0.11970052123069763,
+        0.32064998149871826
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the round object on the floor in the bedroom?",
+    "answer": "It's a rug.",
+    "category": "object",
+    "question_id": "a3a48006-6b74-51de-91a6-439b8de2f3f8",
+    "episode_history": "00108-oStKKWkQ1id",
+    "position": [
+      8.885847091674805,
+      0.039113134145736694,
+      -4.8292741775512695
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.845782279968262,
+        0.039113134145736694,
+        1.2843480110168457
+      ],
+      "rotation": [
+        -0.5,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What's that thing hanging on the wall above the console table in the bedroom?",
+    "answer": "It's a mirror.",
+    "category": "object",
+    "question_id": "9cbdeba9-0803-5cdb-a931-70236deacbff",
+    "episode_history": "00177-VSxVP19Cdyw",
+    "position": [
+      2.993439197540283,
+      0.07247555255889893,
+      -2.2450499534606934
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.7375540733337402,
+        0.08144989609718323,
+        0.15791751444339752
+      ],
+      "rotation": [
+        -0.5,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the object next to the painting on the table in the livig room?",
+    "answer": "It's a potted plant.",
+    "category": "object",
+    "question_id": "372b9b70-d586-587c-a3e8-01c8e409bb3d",
+    "episode_history": "00582-TYDavTf8oyy",
+    "position": [
+      0.868154764175415,
+      0.11203360557556152,
+      -2.6790459156036377
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.2687134742736816,
+        0.11203360557556152,
+        -5.241217136383057
+      ],
+      "rotation": [
+        0.25881892442703247,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What type of artwork is hanging on the wall in the bathroom?",
+    "answer": "It's a set of framed prints featuring Paris landmarks.",
+    "category": "object",
+    "question_id": "2f453fa7-245e-59c9-a2a2-633a43399d4f",
+    "episode_history": "00891-cvZr5TUy5C5",
+    "position": [
+      -2.255228042602539,
+      0.07216382026672363,
+      4.942382335662842
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.023118495941162,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      "rotation": [
+        0.49999991059303284,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the walls in the hallway?",
+    "answer": "The walls in the hallway are yellow.",
+    "category": "attribute",
+    "question_id": "a90b3e8f-d843-5032-9d30-41a3c19ffba9",
+    "episode_history": "00720-8B43pG641ff",
+    "position": [
+      2.80112886428833,
+      0.05302762985229492,
+      3.099658489227295
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.300318241119385,
+        0.05302762985229492,
+        1.337224006652832
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the cushions on the sofa in the living room the same color?",
+    "answer": "No, the cushions are in different colors.",
+    "category": "attribute",
+    "question_id": "5ad9bca6-8035-59aa-ad20-8829b6603233",
+    "episode_history": "00203-VoVGtfYrpuQ",
+    "position": [
+      -4.508925437927246,
+      -1.84773588180542,
+      -3.2286458015441895
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.133925437927246,
+        -1.84773588180542,
+        1.1038858890533447
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the design style of the curtains found within the dining room area?",
+    "answer": "The dining room curtains boast a patterned design.",
+    "category": "attribute",
+    "question_id": "786bc83a-3b05-5cef-b767-9d28830af91c",
+    "episode_history": "00835-q3zU7Yy5E5s",
+    "position": [
+      -9.69465446472168,
+      0.03521956503391266,
+      0.8370879888534546
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.4291090965271,
+        0.03521956503391266,
+        2.5781137943267822
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the wall color in my bedroom pink?",
+    "answer": "Yes, one of the walls is painted pink.",
+    "category": "attribute",
+    "question_id": "0d9aa5a6-8f63-5f8a-9892-72d1e5c22d6c",
+    "episode_history": "00476-NtnvZSMK3en",
+    "position": [
+      3.642902135848999,
+      2.98169207572937,
+      -0.9520211815834045
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        6.215315341949463,
+        2.98169207572937,
+        -3.8750319480895996
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.25881898403167725,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the lab coat in the laboratory?",
+    "answer": "It's white.",
+    "category": "attribute",
+    "question_id": "4334211f-04b2-50f1-949b-e84f859f364b",
+    "episode_history": "00662-aRKASs4e8j1",
+    "position": [
+      7.155906677246094,
+      0.19740638136863708,
+      -6.46432638168335
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.307828903198242,
+        0.19740638136863708,
+        1.2186861038208008
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What material is the shower stall in the bathroom constructed from?",
+    "answer": "The shower stall is constructed from glass.",
+    "category": "attribute",
+    "question_id": "2fc1b124-d84b-5e68-a1ca-ca09ed9f89c7",
+    "episode_history": "00835-q3zU7Yy5E5s",
+    "position": [
+      -6.713814735412598,
+      2.6352195739746094,
+      1.8990228176116943
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.411009311676025,
+        2.6352195739746094,
+        -2.7128562927246094
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.4999999701976776,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the kitchen cabinets white?",
+    "answer": "No, they are not white.",
+    "category": "attribute",
+    "question_id": "60d1c942-873b-5319-b826-fe91f696561e",
+    "episode_history": "00757-LVgQNuK8vtv",
+    "position": [
+      -1.2694807052612305,
+      0.19365596771240234,
+      -3.8571114540100098
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.121022701263428,
+        0.19365596771240234,
+        -0.5236563086509705
+      ],
+      "rotation": [
+        -0.8660253286361694,
+        0.0,
+        -0.5000001788139343,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the material composition of the ceiling fan blades located in the bedroom?",
+    "answer": "The bedroom's ceiling fan blades are crafted from wood.",
+    "category": "attribute",
+    "question_id": "40e97c0a-6e1f-5f08-a8aa-3763f528bbff",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      -2.5360732078552246,
+      1.762778401374817,
+      -0.32079920172691345
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.9445667266845703,
+        1.6791737079620361,
+        0.45372000336647034
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the composition of the hallway's wall finish?",
+    "answer": "The hallway's wall possesses a stone finish.",
+    "category": "attribute",
+    "question_id": "adddf25e-7e35-56ba-a816-32b3785f1986",
+    "episode_history": "00891-cvZr5TUy5C5",
+    "position": [
+      -1.923680067062378,
+      -2.9278361797332764,
+      -0.14560672640800476
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.198199510574341,
+        -2.9278361797332764,
+        2.311924934387207
+      ],
+      "rotation": [
+        0.2588191032409668,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the material composition of the living room's ceiling?",
+    "answer": "The living room's ceiling is composed of wood.",
+    "category": "attribute",
+    "question_id": "c8aaf87d-b67e-57f9-b372-bfab9734a33c",
+    "episode_history": "00508-4vwGX7U38Ux",
+    "position": [
+      3.9867687225341797,
+      0.16935673356056213,
+      1.0927951335906982
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.8106801509857178,
+        0.13024532794952393,
+        4.476511478424072
+      ],
+      "rotation": [
+        1.1920928955078125e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What kind of scenery can be observed from the balcony?",
+    "answer": "The balcony offers a view that is largely characterized by an urban landscape, featuring numerous buildings.",
+    "category": "attribute",
+    "question_id": "0034fd32-6704-5bae-a5b9-2d5620ae56f7",
+    "episode_history": "00404-QN2dRqwd84J",
+    "position": [
+      -3.427443265914917,
+      0.1914040446281433,
+      2.348907470703125
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.5779073238372803,
+        0.1914040446281433,
+        -5.91622257232666
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What type of design does the bedding feature?",
+    "answer": "The design featured on the bedding is geometric in nature.",
+    "category": "attribute",
+    "question_id": "8cc7b36c-0dd2-5512-ade6-24fdc5f2f7ac",
+    "episode_history": "00643-ggNAcMh8JPT",
+    "position": [
+      2.1913599967956543,
+      0.1174783706665039,
+      0.3374388813972473
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.2179555743932724,
+        0.1174783706665039,
+        -4.028586387634277
+      ],
+      "rotation": [
+        0.8660253286361694,
+        0.0,
+        -0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the sofa in the living room?",
+    "answer": "Light beige.",
+    "category": "attribute",
+    "question_id": "0207e141-e903-5142-8633-1c5a60a1c499",
+    "episode_history": "00848-ziup5kvtCCR",
+    "position": [
+      4.683368682861328,
+      0.021223172545433044,
+      0.7664854526519775
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.9089059829711914,
+        0.021223172545433044,
+        2.7063589096069336
+      ],
+      "rotation": [
+        0.2588191032409668,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the couch in the living room?",
+    "answer": "The couch is orange.",
+    "category": "attribute",
+    "question_id": "ba8d17aa-811f-5a75-8529-176cdcf31b00",
+    "episode_history": "00099-226REUyJh2K",
+    "position": [
+      0.09146072715520859,
+      0.17153185606002808,
+      5.672006607055664
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.609293460845947,
+        0.17153185606002808,
+        10.234846115112305
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Can you tell me the color of the wall in the entryway?",
+    "answer": "The wall in the entryway is a light gray shade.",
+    "category": "attribute",
+    "question_id": "b88a6811-6a1d-5c76-ab19-4dc76cc5af4a",
+    "episode_history": "00382-S7uMvxjBVZq",
+    "position": [
+      -4.964337348937988,
+      0.06446343660354614,
+      0.7171143889427185
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.304729700088501,
+        -0.054288916289806366,
+        -2.353059768676758
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        8.940696716308594e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the cabinets above the kitchen counter?",
+    "answer": "The cabinets are a dark wood color.",
+    "category": "attribute",
+    "question_id": "60938b86-c419-5370-abcc-1efa3438afe9",
+    "episode_history": "00569-YJDUB7hWg9h",
+    "position": [
+      -9.945794105529785,
+      0.21057741343975067,
+      -2.5192432403564453
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.164707183837891,
+        0.20962770283222198,
+        -0.7692432403564453
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What kind of design do the bedroom curtains exhibit?",
+    "answer": "The bedroom curtains feature a striped design.",
+    "category": "attribute",
+    "question_id": "fb400ff5-b2c7-511a-9d63-01b92fc352d5",
+    "episode_history": "00745-yX5efd48dLf",
+    "position": [
+      2.253873348236084,
+      0.05998396873474121,
+      -0.17914777994155884
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.6713416576385498,
+        0.05998396873474121,
+        3.311877489089966
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the words on the whiteboard in the conference room?",
+    "answer": "Green or black.",
+    "category": "attribute",
+    "question_id": "40f4183a-708a-50a9-9cfd-62f3fdef3281",
+    "episode_history": "00105-xWvSkKiWQpC",
+    "position": [
+      -0.31530070304870605,
+      0.016809388995170593,
+      -0.5563346743583679
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -8.432539939880371,
+        0.05874449014663696,
+        4.144974231719971
+      ],
+      "rotation": [
+        2.8312206268310547e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What material constitutes the frame of the front door?",
+    "answer": "The frame is constructed from wood.",
+    "category": "attribute",
+    "question_id": "4291d578-becd-5a9f-a8e4-f2c6c2d5671b",
+    "episode_history": "00172-bB6nKqfsb1z",
+    "position": [
+      5.507226943969727,
+      -3.2899491786956787,
+      7.352717399597168
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.240367889404297,
+        -3.2224183082580566,
+        5.477717399597168
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the shower curtain in the bathroom??",
+    "answer": "It is white.",
+    "category": "attribute",
+    "question_id": "2d3d393e-e5d4-5f88-a97b-8b1caf7970c1",
+    "episode_history": "00250-U3oQjwTuMX8",
+    "position": [
+      -6.008684158325195,
+      0.07911548018455505,
+      -3.0954015254974365
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.8920060396194458,
+        0.07911548018455505,
+        -10.669973373413086
+      ],
+      "rotation": [
+        -0.8660253286361694,
+        0.0,
+        0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the bathroom mirror framed?",
+    "answer": "Yes, it has a decorative frame.",
+    "category": "attribute",
+    "question_id": "994f8aba-1c57-5580-81fe-c8a3347593c9",
+    "episode_history": "00847-bCPU9suPUw9",
+    "position": [
+      6.754424571990967,
+      2.880223035812378,
+      1.746516466140747
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.3635597825050354,
+        2.880223035812378,
+        2.0825483798980713
+      ],
+      "rotation": [
+        1.1920928955078125e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the walls in the hallway?",
+    "answer": "The walls in the hallway are light beige.",
+    "category": "attribute",
+    "question_id": "a90b3e8f-d843-5032-9d30-41a3c19ffba9",
+    "episode_history": "00844-q5QZSEeHe5g",
+    "position": [
+      -0.09247101843357086,
+      3.3620712757110596,
+      -7.085259437561035
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.385847091674805,
+        3.353877067565918,
+        -4.045283794403076
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the shelves in the cloakroom?",
+    "answer": "They are white.",
+    "category": "attribute",
+    "question_id": "da38858f-81c4-500b-b104-1e9d13acd0fe",
+    "episode_history": "00238-j6fHrce9pHR",
+    "position": [
+      -4.424798965454102,
+      0.0835769772529602,
+      -1.8977843523025513
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        8.971324920654297,
+        0.0835769772529602,
+        3.6783101558685303
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the tool wall in the warehouse?",
+    "answer": "It's blue.",
+    "category": "attribute",
+    "question_id": "6b4dd9a1-59ce-5164-acfc-c5b2064a6005",
+    "episode_history": "00087-YY8rqV6L6rf",
+    "position": [
+      -3.737689256668091,
+      0.02108585834503174,
+      -3.9567081928253174
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.0476365089416504,
+        0.02108585834503174,
+        4.347108840942383
+      ],
+      "rotation": [
+        -0.2588190734386444,
+        0.0,
+        -0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color of the curtains located within the dining room?",
+    "answer": "The curtains adorning the dining room windows are of a blue hue.",
+    "category": "attribute",
+    "question_id": "437d0ffe-2dfe-5345-bae1-0906559293aa",
+    "episode_history": "00382-S7uMvxjBVZq",
+    "position": [
+      -0.3289794623851776,
+      -0.02355780452489853,
+      -2.5143980979919434
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.693224906921387,
+        0.06446343660354614,
+        -3.7124691009521484
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the material composition of the cabinet in the dining room?",
+    "answer": "The cabinet is composed of glass.",
+    "category": "attribute",
+    "question_id": "913a099b-5ea8-5c1a-a71e-f35eb79827ce",
+    "episode_history": "00463-URjpCob8MGw",
+    "position": [
+      -2.3440299034118652,
+      3.0426383018493652,
+      1.2415690422058105
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.403278112411499,
+        3.0426383018493652,
+        8.276285171508789
+      ],
+      "rotation": [
+        -0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the rug on the floor in the bedroom?",
+    "answer": "It's blue.",
+    "category": "attribute",
+    "question_id": "87e5169e-5807-5e8e-ba31-6f1ee6d69786",
+    "episode_history": "00108-oStKKWkQ1id",
+    "position": [
+      8.885847091674805,
+      0.039113134145736694,
+      -4.8292741775512695
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.845782279968262,
+        0.039113134145736694,
+        1.2843480110168457
+      ],
+      "rotation": [
+        -0.5,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the railing on the stairs?",
+    "answer": "It's brown.",
+    "category": "attribute",
+    "question_id": "e6c45ea2-df09-51a5-adc5-7e7478a0d43c",
+    "episode_history": "00560-gjhYih4upQ9",
+    "position": [
+      2.4917092323303223,
+      -2.3712596893310547,
+      -3.184605598449707
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        6.489305019378662,
+        -2.3712596893310547,
+        -1.309605598449707
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067690849304,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the curtains in the living room?",
+    "answer": "Brown.",
+    "category": "attribute",
+    "question_id": "d00dcada-c3a1-56b1-a644-346eb469171b",
+    "episode_history": "00217-qz3829g1Lzf",
+    "position": [
+      3.2039153575897217,
+      0.033981382846832275,
+      4.765056610107422
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.249159336090088,
+        0.033981382846832275,
+        -0.5383676886558533
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.258819043636322,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What material are the kitchen stools constructed from?",
+    "answer": "The kitchen stools are constructed from metal.",
+    "category": "attribute",
+    "question_id": "87adb6c8-63d5-5758-b41f-b54ebbf34cf0",
+    "episode_history": "00813-svBbv1Pavdk",
+    "position": [
+      12.113446235656738,
+      0.07754743099212646,
+      -0.3176444172859192
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.31681489944458,
+        0.07754743099212646,
+        3.606394052505493
+      ],
+      "rotation": [
+        0.7071067094802856,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the color shade of the sofa situated in the living room?",
+    "answer": "The sofa situated in the living room is of a dark brown shade.",
+    "category": "attribute",
+    "question_id": "a20d1be9-42c7-5330-951d-1e07567fd973",
+    "episode_history": "00685-ENiCjXWB6aQ",
+    "position": [
+      -0.6440937519073486,
+      0.18881310522556305,
+      6.513424873352051
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.26909375190734863,
+        0.18881310522556305,
+        8.662943840026855
+      ],
+      "rotation": [
+        -2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the bedroom walls?",
+    "answer": "The bedroom walls are coated with a light beige hue.",
+    "category": "attribute",
+    "question_id": "15ee16f2-ace1-54a8-a7d0-de24c8cdf006",
+    "episode_history": "00475-g7hUFVNac26",
+    "position": [
+      7.424051761627197,
+      -2.8096816539764404,
+      0.5217916369438171
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.16202569007873535,
+        -2.7373814582824707,
+        2.554213047027588
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        1.1920928955078125e-07,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Does the wall have any visible cracks or damage in the bathroom?",
+    "answer": "No, the wall appears to be in good condition without visible cracks.",
+    "category": "attribute",
+    "question_id": "03b59c74-b2b9-5fb2-b485-90017f7e343c",
+    "episode_history": "00404-QN2dRqwd84J",
+    "position": [
+      3.604541301727295,
+      0.1914040446281433,
+      -5.170161247253418
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.1831917762756348,
+        0.1914040446281433,
+        1.2582793235778809
+      ],
+      "rotation": [
+        -0.9659258127212524,
+        0.0,
+        0.2588192820549011,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the towels on the shelf all the same color in the washroom?",
+    "answer": "No, there are different colors among the towels.",
+    "category": "attribute",
+    "question_id": "e913f9cc-63d3-5f0d-afb5-c7f940787824",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      -0.5684376955032349,
+      1.0791736841201782,
+      3.0245819091796875
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.727128505706787,
+        1.0791736841201782,
+        7.117802143096924
+      ],
+      "rotation": [
+        1.4901161193847656e-07,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a curtain hanging beside the window?",
+    "answer": "No, there is no curtain, just the blinds.",
+    "category": "attribute",
+    "question_id": "c35c570f-5fbd-5cb1-a718-ecdd153ebfbd",
+    "episode_history": "00706-YHmAkqgwe2p",
+    "position": [
+      -5.041609287261963,
+      0.07948863506317139,
+      -0.41836869716644287
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -11.981188774108887,
+        0.07948863506317139,
+        1.4231376647949219
+      ],
+      "rotation": [
+        0.7071067690849304,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is the sofa in the study dark-colored?",
+    "answer": "Yes, the sofa is dark gray.",
+    "category": "attribute",
+    "question_id": "4f798c65-8a62-53be-8192-02cb09a302f4",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      2.119546890258789,
+      0.09660491347312927,
+      -0.4164654016494751
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.8270792961120605,
+        0.08834502846002579,
+        5.389142990112305
+      ],
+      "rotation": [
+        -0.5000001192092896,
+        0.0,
+        0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the curtains in the bedroom?",
+    "answer": "They are black.",
+    "category": "attribute",
+    "question_id": "770d079f-dd5a-5ab1-bc25-341d909921c5",
+    "episode_history": "00386-b3WpMbPFB6q",
+    "position": [
+      -3.8687238693237305,
+      0.16482782363891602,
+      3.2277579307556152
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.961413860321045,
+        0.16482782363891602,
+        3.591071128845215
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        -0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color are the curtains in the living room?",
+    "answer": "They are gray.",
+    "category": "attribute",
+    "question_id": "d00dcada-c3a1-56b1-a644-346eb469171b",
+    "episode_history": "00043-Jfyvj3xn2aJ",
+    "position": [
+      -1.3772943019866943,
+      0.05875343084335327,
+      -5.31152868270874
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.176332950592041,
+        0.05875343084335327,
+        -3.945502758026123
+      ],
+      "rotation": [
+        0.49999991059303284,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the material composition of the frame surrounding the painting located to the left of the television in the living area?",
+    "answer": "The frame is composed of wood.",
+    "category": "attribute",
+    "question_id": "424d6464-5b48-53a2-a06b-9ec96c978cb4",
+    "episode_history": "00808-y9hTuugGdiq",
+    "position": [
+      -1.32992684841156,
+      -2.7386093139648438,
+      3.5878303050994873
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.583036422729492,
+        -2.7386093139648438,
+        4.4464111328125
+      ],
+      "rotation": [
+        1.7881393432617188e-07,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What type of design do the living room curtains possess?",
+    "answer": "A floral pattern is present on the living room curtains.",
+    "category": "attribute",
+    "question_id": "980be508-fa13-554e-9a37-de7d616d3e72",
+    "episode_history": "00835-q3zU7Yy5E5s",
+    "position": [
+      -5.632645130157471,
+      0.03521956503391266,
+      2.6953964233398438
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -9.547003746032715,
+        0.03521956503391266,
+        0.9350972771644592
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are the shelves in the closet in the cloakroom adjustable?",
+    "answer": "No, the shelves are fixed and cannot be adjusted.",
+    "category": "attribute",
+    "question_id": "db680f59-8d5a-5381-a81d-d0672d7fea56",
+    "episode_history": "00862-LT9Jq6dN3Ea",
+    "position": [
+      0.8408656120300293,
+      3.306028127670288,
+      -1.251561164855957
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        3.065188407897949,
+        3.306028127670288,
+        -4.5831146240234375
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.2588190734386444,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many pillows are on the bed in my bedroom?",
+    "answer": "There are six pillows on the bed.",
+    "category": "counting",
+    "question_id": "0bf13e1c-60c8-5c9c-b3bb-1797e7387b6e",
+    "episode_history": "00546-nS8T59Aw3sf",
+    "position": [
+      6.3116021156311035,
+      2.9554762840270996,
+      -2.775286912918091
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.729069709777832,
+        2.9554762840270996,
+        -3.400286912918091
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        0.4999999403953552,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many rolls of toilet paper do I have left in the bathroom?",
+    "answer": "There is one roll of toilet paper on the holder.",
+    "category": "counting",
+    "question_id": "f54f247a-2cec-56a2-8b0f-fde022e2dd45",
+    "episode_history": "00313-PE6kVEtrxtj",
+    "position": [
+      -0.4807608723640442,
+      2.8985278606414795,
+      4.735414505004883
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -3.5826919078826904,
+        2.8985278606414795,
+        1.5215685367584229
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "I plan to bring in two guests later. Are there two chairs available for them to sit on in the study?",
+    "answer": "No, there is only one chair available.",
+    "category": "counting",
+    "question_id": "2ed81791-9626-5548-beb3-b8adfddba30f",
+    "episode_history": "00173-qZ4B7U6XE5Y",
+    "position": [
+      -3.1854729652404785,
+      0.1653902530670166,
+      2.682779550552368
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.40745916962623596,
+        0.1653902530670166,
+        0.7591606378555298
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.4999999403953552,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there more than ten pictures hanging on the wall in the hallway?",
+    "answer": "Yes, there are far more than ten photos.",
+    "category": "counting",
+    "question_id": "351ad5d4-b3b8-5366-bdaf-a77e7607190d",
+    "episode_history": "00016-qk9eeNeR4vw",
+    "position": [
+      -1.6127612590789795,
+      0.08975833654403687,
+      -5.776723384857178
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -6.952319145202637,
+        0.08975833654403687,
+        -3.2388439178466797
+      ],
+      "rotation": [
+        -0.8660253882408142,
+        0.0,
+        -0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many lights are there in the entryway?",
+    "answer": "There is one light in the entryway.",
+    "category": "counting",
+    "question_id": "5daa933d-13de-5aef-86b2-6f480831e627",
+    "episode_history": "00547-9h5JJxM6E5S",
+    "position": [
+      2.640321969985962,
+      0.1610340178012848,
+      -0.39640018343925476
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        7.316718101501465,
+        0.1610340178012848,
+        5.677156925201416
+      ],
+      "rotation": [
+        0.2588193118572235,
+        0.0,
+        -0.9659257531166077,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many chairs are there by the kitchen counter?",
+    "answer": "Five.",
+    "category": "counting",
+    "question_id": "2f13ce74-5c15-5ca2-837c-d4520867c304",
+    "episode_history": "00210-j2EJhFEQGCL",
+    "position": [
+      1.598753571510315,
+      0.12694469094276428,
+      6.054622173309326
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.7649407386779785,
+        0.12694469094276428,
+        2.6010210514068604
+      ],
+      "rotation": [
+        -1.0,
+        0.0,
+        -2.8312206268310547e-07,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many pillows are on the bed in the bedroom?",
+    "answer": "There are four pillows on the bed.",
+    "category": "counting",
+    "question_id": "da0c1f29-aa99-5000-872b-689a9ccb62f7",
+    "episode_history": "00172-bB6nKqfsb1z",
+    "position": [
+      3.7649788856506348,
+      0.11005091667175293,
+      10.764211654663086
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.749331474304199,
+        0.11005091667175293,
+        5.032162666320801
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many paintings are hanging in the entryway?",
+    "answer": "There are five paintings on the wall.",
+    "category": "counting",
+    "question_id": "a78ac457-9242-544d-8de2-54ad667df802",
+    "episode_history": "00880-Nfvxx8J5NCo",
+    "position": [
+      -2.2221364974975586,
+      0.1808570772409439,
+      -1.6389625072479248
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.5391238927841187,
+        0.1808570772409439,
+        -0.9559497833251953
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many chairs are around the dining table?",
+    "answer": "There are eight chairs around the dining table.",
+    "category": "counting",
+    "question_id": "9ec1842a-775c-5399-a0c1-e8564fa1eaec",
+    "episode_history": "00258-2Pc8W48bu21",
+    "position": [
+      4.440115928649902,
+      0.07058662921190262,
+      9.148937225341797
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.264896035194397,
+        -0.009847024455666542,
+        -0.7433273196220398
+      ],
+      "rotation": [
+        0.8660253286361694,
+        0.0,
+        0.5000001192092896,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many towels are hanging in the bathroom?",
+    "answer": "There are two towels hanging on the wall.",
+    "category": "counting",
+    "question_id": "90059b30-763f-5b1a-b8a9-408965adbd8f",
+    "episode_history": "00188-dQrLTxHvLXU",
+    "position": [
+      5.151341915130615,
+      2.8822133541107178,
+      1.811892032623291
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.44381028413772583,
+        2.8822133541107178,
+        2.655773162841797
+      ],
+      "rotation": [
+        0.7071067094802856,
+        0.0,
+        0.7071068286895752,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many plants are in the living room?",
+    "answer": "There are four plants in the living room.",
+    "category": "counting",
+    "question_id": "8c170b09-171e-5c55-8f4a-2c835fd535df",
+    "episode_history": "00234-nACV8wLu1u5",
+    "position": [
+      8.310996055603027,
+      -2.7355449199676514,
+      -4.992231369018555
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.7499590516090393,
+        -2.7355449199676514,
+        0.02331295609474182
+      ],
+      "rotation": [
+        0.7071069478988647,
+        0.0,
+        0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Is there a side table in the corner of the bedroom?",
+    "answer": "Yes.",
+    "category": "counting",
+    "question_id": "b9c94492-cc9c-5948-a729-1ff905fc7f71",
+    "episode_history": "00723-hWDDQnSDMXb",
+    "position": [
+      0.11430402845144272,
+      0.4414520263671875,
+      0.9049071669578552
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.107410430908203,
+        0.4414520263671875,
+        1.40676748752594
+      ],
+      "rotation": [
+        0.25881919264793396,
+        0.0,
+        -0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many windows are visible in the bedroom?",
+    "answer": "There is one window.",
+    "category": "counting",
+    "question_id": "f4fd27ae-be62-58a6-85ca-f427880521f7",
+    "episode_history": "00744-1S7LAXRdDqK",
+    "position": [
+      -8.716836929321289,
+      -2.608400583267212,
+      -5.4417195320129395
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.971827745437622,
+        -2.608400583267212,
+        -6.089191436767578
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        1.7881393432617188e-07,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "I was planning to have three friends stay over. Are the bedroom enough beds for them?",
+    "answer": "No, there is only one bunk bed which can sleep two people.",
+    "category": "counting",
+    "question_id": "f806f723-587c-5cc3-a924-da1b1526bb12",
+    "episode_history": "00820-mL8ThkuaVTM",
+    "position": [
+      4.57203483581543,
+      2.8239920139312744,
+      0.900955855846405
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.6113978624343872,
+        2.8239920139312744,
+        -0.07084544003009796
+      ],
+      "rotation": [
+        0.49999991059303284,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many pillows are on the bed?",
+    "answer": "There are two pillows on the bed.",
+    "category": "counting",
+    "question_id": "3464f27a-40e0-59de-a993-02b26925daa4",
+    "episode_history": "00750-E1NrAhMoqvB",
+    "position": [
+      6.438672065734863,
+      0.06217825412750244,
+      3.852320909500122
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        11.213191032409668,
+        0.06217825412750244,
+        2.057859420776367
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        -0.25881892442703247,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many decorative items are on the media console below the television?",
+    "answer": "There are two decorative items on the media console.",
+    "category": "counting",
+    "question_id": "c3c4b93d-e4e2-5fbd-8c55-96ceda2bee04",
+    "episode_history": "00203-VoVGtfYrpuQ",
+    "position": [
+      -2.628171443939209,
+      -1.84773588180542,
+      -5.3433942794799805
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.128171443939209,
+        -1.84773588180542,
+        1.3707075119018555
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there more than eight guitars hanging on the wall?",
+    "answer": "Yes, there are at least eight guitars hanging on the wall.",
+    "category": "counting",
+    "question_id": "0fe8dbb9-0871-5cdc-aa79-42005a8a4d37",
+    "episode_history": "00384-ceJTwFNjqCt",
+    "position": [
+      -5.2972412109375,
+      -0.0034647732973098755,
+      0.2580108046531677
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.639042615890503,
+        -0.0034647732973098755,
+        -3.0098683834075928
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.5,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many framed pictures on the wall in the hallway?",
+    "answer": "Seven.",
+    "category": "counting",
+    "question_id": "878c4ff8-76cf-5b2a-9597-26dc9ad5f130",
+    "episode_history": "00210-j2EJhFEQGCL",
+    "position": [
+      -11.227849006652832,
+      0.12694469094276428,
+      9.520145416259766
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -19.680788040161133,
+        0.12694469094276428,
+        -6.110772609710693
+      ],
+      "rotation": [
+        0.7071065306663513,
+        0.0,
+        0.7071070671081543,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many pictures are hanging on the wall in the living room?",
+    "answer": "There is one picture hanging on the wall.",
+    "category": "counting",
+    "question_id": "7f803dc0-3b55-578a-b498-ca6af48acda0",
+    "episode_history": "00401-H8rQCnvBgo6",
+    "position": [
+      -3.580469846725464,
+      0.1905980259180069,
+      -4.403405666351318
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -4.278654098510742,
+        0.1905980259180069,
+        -8.088825225830078
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many glass panels are there in the front door in the entryway?",
+    "answer": "There are three glass panels in the front door.",
+    "category": "counting",
+    "question_id": "acb2e780-229d-5188-b508-bdba7933b0c8",
+    "episode_history": "00414-77mMEyxhs44",
+    "position": [
+      -0.0007646083831787109,
+      0.16044098138809204,
+      -4.017301559448242
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.9337773323059082,
+        0.16044098138809204,
+        -3.767301559448242
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many layers of curtains are there hanging by the window in the dining room?",
+    "answer": "There are two layers of curtains.",
+    "category": "counting",
+    "question_id": "91dfdc3e-f391-535c-a087-785fd07ad417",
+    "episode_history": "00172-bB6nKqfsb1z",
+    "position": [
+      1.8625917434692383,
+      -3.2899491786956787,
+      3.3620383739471436
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.3308422565460205,
+        -3.2899491786956787,
+        11.460807800292969
+      ],
+      "rotation": [
+        -2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there any empty spaces left on the bookshelf in the study for new books?",
+    "answer": "No, all the spaces are occupied.",
+    "category": "counting",
+    "question_id": "812f16ed-0989-52b0-a7b7-45609ee0111a",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      -5.2465105056762695,
+      0.079173743724823,
+      15.230395317077637
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.7971441745758057,
+        0.079173743724823,
+        20.521366119384766
+      ],
+      "rotation": [
+        -0.9659258127212524,
+        0.0,
+        0.25881919264793396,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many electrical panels are on the wall in the garage?",
+    "answer": "There are two electrical panels on the wall.",
+    "category": "counting",
+    "question_id": "1b14cfaa-705d-5688-bd12-9260c0f7c45d",
+    "episode_history": "00238-j6fHrce9pHR",
+    "position": [
+      -8.130267143249512,
+      0.0835769772529602,
+      -2.700613021850586
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -16.58884048461914,
+        0.0835769772529602,
+        3.1943154335021973
+      ],
+      "rotation": [
+        0.5000003576278687,
+        0.0,
+        0.8660252094268799,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "Are there any decorations on the wall in the entryway?",
+    "answer": "No, there are no decorations on the wall.",
+    "category": "counting",
+    "question_id": "1e14bef1-2d24-5645-80dd-62ac541e99c2",
+    "episode_history": "00567-KjZrPggnHm8",
+    "position": [
+      4.7978515625,
+      0.08355426788330078,
+      -11.675041198730469
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.246524453163147,
+        0.08355426788330078,
+        0.1674034148454666
+      ],
+      "rotation": [
+        0.5000001192092896,
+        0.0,
+        0.8660253882408142,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many window panes can I see in the living room?",
+    "answer": "There are three window panes.",
+    "category": "counting",
+    "question_id": "2e033769-e0fe-5f05-a36f-e62ac9869090",
+    "episode_history": "00166-RaYrxWt5pR1",
+    "position": [
+      1.2249151468276978,
+      0.058402180671691895,
+      6.0758056640625
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.355051040649414,
+        0.058402180671691895,
+        8.533337593078613
+      ],
+      "rotation": [
+        2.9802322387695312e-08,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many panels are there in the sliding door?",
+    "answer": "There are two panels in the sliding door.",
+    "category": "counting",
+    "question_id": "4228465e-7d30-5c13-a083-9e2c1342fbcc",
+    "episode_history": "00217-qz3829g1Lzf",
+    "position": [
+      2.2749767303466797,
+      0.033981382846832275,
+      -0.6042683720588684
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.072479724884033,
+        0.033981382846832275,
+        5.241179943084717
+      ],
+      "rotation": [
+        -0.258819043636322,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "I need to do laundry for three loads. How many washing machines do I have available in the laundry room?",
+    "answer": "You have two washing machines available.",
+    "category": "counting",
+    "question_id": "030342aa-69c5-5c54-b116-d368f3db1853",
+    "episode_history": "00582-TYDavTf8oyy",
+    "position": [
+      1.5569645166397095,
+      0.11203360557556152,
+      -11.069664001464844
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.9185189008712769,
+        0.11203360557556152,
+        -2.7220354080200195
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How many cushions are there on the sofa next to the curtain?",
+    "answer": "Only one.",
+    "category": "counting",
+    "question_id": "d8c51951-89b2-5111-8ba3-f0629f054137",
+    "episode_history": "00135-HeSYRw7eMtG",
+    "position": [
+      5.595519065856934,
+      -0.0009930133819580078,
+      -6.032245635986328
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.6111406087875366,
+        -0.0009930133819580078,
+        -5.144559383392334
+      ],
+      "rotation": [
+        0.9659258723258972,
+        0.0,
+        0.258819043636322,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do to keep the living room warm during winter?",
+    "answer": "You can turn on the heater.",
+    "category": "knowledge",
+    "question_id": "5232cea8-df9a-5084-ad20-94824de1ace0",
+    "episode_history": "00463-URjpCob8MGw",
+    "position": [
+      -1.4083385467529297,
+      3.0426383018493652,
+      5.625517845153809
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.2076445817947388,
+        3.0426383018493652,
+        3.898620128631592
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What color is the wall in the bedroom?",
+    "answer": "The wall is painted a light blue.",
+    "category": "knowledge",
+    "question_id": "80fd1482-b829-5087-b4be-a6625ba11f76",
+    "episode_history": "00802-wcojb4TFT35",
+    "position": [
+      2.208226203918457,
+      2.5949201583862305,
+      -17.248615264892578
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.487393856048584,
+        2.5949201583862305,
+        -14.720625877380371
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What can I use to clean the basement floors down here?",
+    "answer": "You can use the vacuum cleaner that is on the floor.",
+    "category": "knowledge",
+    "question_id": "f6813520-b6ca-5108-a5c1-af79946f823a",
+    "episode_history": "00802-wcojb4TFT35",
+    "position": [
+      -1.6175525188446045,
+      -2.205080032348633,
+      1.2190887928009033
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -1.1175525188446045,
+        -2.205080032348633,
+        -2.2629621028900146
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do if I want a cold drink?",
+    "answer": "I can get one from the fridge.",
+    "category": "knowledge",
+    "question_id": "0861516f-04a9-59fb-907d-4d754cbcfc94",
+    "episode_history": "00188-dQrLTxHvLXU",
+    "position": [
+      5.2576775550842285,
+      -0.3177868127822876,
+      -3.8545751571655273
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        0.40813910961151123,
+        -0.3177868127822876,
+        -5.415973663330078
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do to keep the living room cool during summer?",
+    "answer": "You can turn on the air conditioner.",
+    "category": "knowledge",
+    "question_id": "2a8e3765-8b54-51f5-9af6-317d9f2597f5",
+    "episode_history": "00463-URjpCob8MGw",
+    "position": [
+      -1.4083385467529297,
+      3.0426383018493652,
+      5.625517845153809
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.2076445817947388,
+        3.0426383018493652,
+        3.898620128631592
+      ],
+      "rotation": [
+        0.866025447845459,
+        0.0,
+        -0.49999991059303284,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do if there's a leak in the laundry area?",
+    "answer": "I should check the hoses on the wall and ensure they are properly connected.",
+    "category": "knowledge",
+    "question_id": "dff00431-31d8-5213-9b73-ed794a15d739",
+    "episode_history": "00877-4ok3usBNeis",
+    "position": [
+      0.548989474773407,
+      -0.5355252027511597,
+      0.5125578045845032
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        6.386458873748779,
+        -0.5355252027511597,
+        4.446169376373291
+      ],
+      "rotation": [
+        0.25881895422935486,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What can I do to adjust the light in the bedroom next to the bathroom?",
+    "answer": "You can close the shutters to reduce the brightness.",
+    "category": "knowledge",
+    "question_id": "f4b32dee-cc25-5493-bc8e-315dad9998fb",
+    "episode_history": "00164-XfUxBGTFQQb",
+    "position": [
+      -2.955054998397827,
+      2.719700574874878,
+      3.375222682952881
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -7.01116943359375,
+        2.719700574874878,
+        1.9473137855529785
+      ],
+      "rotation": [
+        0.5,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do to let some fresh air into the dining room?",
+    "answer": "You can open the patio doors.",
+    "category": "knowledge",
+    "question_id": "b669834b-f656-54b7-ba52-4f0d10b113a2",
+    "episode_history": "00814-p53SfW6mjZe",
+    "position": [
+      -12.658342361450195,
+      0.004813194274902344,
+      5.4708757400512695
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.044743299484253,
+        0.004813194274902344,
+        5.6367316246032715
+      ],
+      "rotation": [
+        0.4999999403953552,
+        0.0,
+        -0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What could I do to let fresh air into the dining room?",
+    "answer": "Open the window.",
+    "category": "knowledge",
+    "question_id": "bda06845-e3e8-5c7a-81f2-bb236c7e20de",
+    "episode_history": "00835-q3zU7Yy5E5s",
+    "position": [
+      -9.69465446472168,
+      0.03521956503391266,
+      0.8370879888534546
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.4291090965271,
+        0.03521956503391266,
+        2.5781137943267822
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do if it gets too hot in the living room?",
+    "answer": "You can turn on the ceiling fan.",
+    "category": "knowledge",
+    "question_id": "08f3255b-bde7-5e3c-838e-c10655f8d434",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      3.1986353397369385,
+      0.018403440713882446,
+      -3.6933751106262207
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        4.709183692932129,
+        0.018403440713882446,
+        1.2609292268753052
+      ],
+      "rotation": [
+        -0.2588190734386444,
+        0.0,
+        -0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "How can I make the bathroom darker?",
+    "answer": "You can turn off the overhead light.",
+    "category": "knowledge",
+    "question_id": "28cb40ca-4f52-55b0-86f4-05c99f388cec",
+    "episode_history": "00401-H8rQCnvBgo6",
+    "position": [
+      -1.848273515701294,
+      0.01988089084625244,
+      0.3277479112148285
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        1.6048393249511719,
+        0.16840247809886932,
+        1.6861757040023804
+      ],
+      "rotation": [
+        -0.7071067094802856,
+        0.0,
+        -0.70710688829422,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What can I do to block out the sunlight coming through the sliding door in the living room?",
+    "answer": "You can draw the curtains.",
+    "category": "knowledge",
+    "question_id": "ff1228af-fed7-5c0c-ba94-7350f3b35c79",
+    "episode_history": "00217-qz3829g1Lzf",
+    "position": [
+      -2.895577907562256,
+      0.033981382846832275,
+      -1.4941647052764893
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.0050132274627686,
+        0.033981382846832275,
+        4.248407363891602
+      ],
+      "rotation": [
+        -0.25881919264793396,
+        0.0,
+        0.9659258127212524,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What game can I play with the board on the wall in the game room?",
+    "answer": "You can play darts.",
+    "category": "knowledge",
+    "question_id": "5b1f2352-4606-557a-bd47-eab79c833fb4",
+    "episode_history": "00064-gQgtJ9Stk5s",
+    "position": [
+      -0.5535037517547607,
+      2.9834132194519043,
+      3.279071569442749
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.136035680770874,
+        2.990328311920166,
+        4.770097255706787
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What type of flooring is in the hallway that I'm looking at?",
+    "answer": "The flooring is tiled.",
+    "category": "knowledge",
+    "question_id": "311cdd70-ce77-5ebf-bcad-e842ed094626",
+    "episode_history": "00255-NGyoyh91xXJ",
+    "position": [
+      10.081591606140137,
+      0.09208207577466965,
+      -0.5802435278892517
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        8.195935249328613,
+        0.09208207577466965,
+        1.5614628791809082
+      ],
+      "rotation": [
+        0.4999999403953552,
+        0.0,
+        0.866025447845459,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do to cool down in the bedroom?",
+    "answer": "You can turn on the air conditioning.",
+    "category": "knowledge",
+    "question_id": "9f2501d4-acf0-5490-909c-2f62932858b5",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      1.1214213371276855,
+      0.08834502846002579,
+      -2.4420735836029053
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.9866487979888916,
+        0.08834502846002579,
+        4.7617573738098145
+      ],
+      "rotation": [
+        -0.70710688829422,
+        0.0,
+        -0.7071066498756409,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do if it gets too hot in the kitchen space?",
+    "answer": "You can adjust the air conditioning to a cooler temperature.",
+    "category": "knowledge",
+    "question_id": "b38e1ea4-6777-5904-a8fe-43b1ad214542",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      3.8403191566467285,
+      0.08834502846002579,
+      5.391189098358154
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        2.787870407104492,
+        0.08834502846002579,
+        -1.8795146942138672
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -2.9802322387695312e-08,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What could I do to enhance the lighting in the bedroom?",
+    "answer": "You could turn on the lamp next to the bed.",
+    "category": "knowledge",
+    "question_id": "e54ddace-f28d-56f2-8c69-580874fc99ba",
+    "episode_history": "00378-DqJKU7YU7dA",
+    "position": [
+      -3.770585536956787,
+      1.0791736841201782,
+      7.174252510070801
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -0.5262194871902466,
+        1.0791736841201782,
+        3.0698204040527344
+      ],
+      "rotation": [
+        0.9659258127212524,
+        0.0,
+        -0.25881922245025635,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What is the white object on the wall in the hallway for?",
+    "answer": "It's a switch for the hallway light.",
+    "category": "knowledge",
+    "question_id": "0076950d-3f61-5af4-8be4-7ed16bdb732f",
+    "episode_history": "00109-GTV2Y73Sn5t",
+    "position": [
+      -7.133129596710205,
+      0.09944963455200195,
+      -3.692809820175171
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -5.233610153198242,
+        0.09944963455200195,
+        -4.06781005859375
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067094802856,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do to lower the lighting in this room?",
+    "answer": "You can turn off the overhead light.",
+    "category": "knowledge",
+    "question_id": "03d6d4ea-9685-53d8-9bf3-2fd2453e032a",
+    "episode_history": "00222-g8Xrdbe9fir",
+    "position": [
+      4.421621322631836,
+      0.16506898403167725,
+      2.631589889526367
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        5.970660209655762,
+        0.16506898403167725,
+        3.814602851867676
+      ],
+      "rotation": [
+        0.2588190734386444,
+        0.0,
+        -0.9659258723258972,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  },
+  {
+    "question": "What should I do if I want to make the bedroom warm in winter?",
+    "answer": "You should turn on the radiator.",
+    "category": "knowledge",
+    "question_id": "6e9fbfe6-2e0e-5f2e-8121-f1330088246f",
+    "episode_history": "00207-FRQ75PjD278",
+    "position": [
+      0.4617607295513153,
+      0.08834502846002579,
+      -3.432192325592041
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "extra_property": {
+      "position": [
+        -2.919661521911621,
+        0.08834502846002579,
+        5.0117573738098145
+      ],
+      "rotation": [
+        -0.5000001788139343,
+        0.0,
+        -0.8660253286361694,
+        0.0
+      ]
+    },
+    "object_id": null,
+    "class": null
+  }
+]
