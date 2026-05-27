@@ -5,7 +5,7 @@
     conference?
   </p> -->
   <p align="center">
-    <a href="">Noah Frahm</a>,
+    <a href="https://noahfrahm.github.io/">Noah Frahm</a>,
     <a href="https://www.linkedin.com/in/prakrut-patel/">Prakrut Patel</a>,
     <a href="https://zhangyuejoslin.github.io/">Yue Zhang</a>,
     <a href="https://yui010206.github.io/">Shoubin Yu</a>,
